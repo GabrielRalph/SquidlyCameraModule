@@ -1,0 +1,13 @@
+(version 1)
+(rule "Tight spacing near chips"
+  (condition "A.intersectsCourtyard('U6') || A.intersectsCourtyard('U7') || A.intersectsCourtyard('J1') || A.intersectsArea('Lens holder')")
+  (constraint clearance (min 0.1mm)))
+(rule "Lens holder: only the sensor, its 12 small capacitors and the screw holes on the front"
+  (condition "A.Type == 'Footprint' && A.Layer == 'F.Cu' && A.Reference != 'U6' && A.Reference != 'H3' && A.Reference != 'H4' && A.Reference != 'C14' && A.Reference != 'C15' && A.Reference != 'C16' && A.Reference != 'C17' && A.Reference != 'C18' && A.Reference != 'C19' && A.Reference != 'C20' && A.Reference != 'C21' && A.Reference != 'C22' && A.Reference != 'C23' && A.Reference != 'C24' && A.Reference != 'C25' && A.intersectsArea('Lens holder')")
+  (constraint disallow footprint))
+(rule "USB socket pegs (maker's footprint, JLCPCB allows 0.2)"
+  (condition "A.memberOfFootprint('J1') && B.memberOfFootprint('J1')")
+  (constraint hole_clearance (min 0.2mm)))
+(rule "Fine-pitch chips: via holes may sit 0.2 mm from copper (JLCPCB minimum)"
+  (condition "A.intersectsCourtyard('U6') || A.intersectsCourtyard('U7') || A.intersectsArea('Lens holder')")
+  (constraint hole_clearance (min 0.2mm)))

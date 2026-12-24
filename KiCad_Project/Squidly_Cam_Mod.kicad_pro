@@ -796,6 +796,10 @@
     [
       "9fd29f2d-e9f5-4a7a-9ed6-2ab12a9b3253",
       "IR_LEDs"
+    ],
+    [
+      "dbb243b5-c8f6-495d-a8aa-4efce1b0cb59",
+      "USB3_TypeC"
     ]
   ],
   "text_variables": {},

@@ -2518,6 +2518,109 @@
 		)
 		(embedded_fonts no)
 	)
+	(symbol "LensHolder_M12_20mm"
+		(pin_names (offset 0))
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files no)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "H"
+			(at 0 7.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LensHolder_M12_20mm"
+			(at 0 -7.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Squidly:LensHolder_M12_20mm_MH20161507"
+			(at 0 -10.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "${KIPRJMOD}/../Datasheets/Sensor/Lens_holder_Arducam_M12_18mm_20mm_options.pdf"
+			(at 0 -12.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "M12 (S-mount) lens holder, 20 mm hole spacing, 16x16x7 mm, fitted by hand with M2 screws"
+			(at 0 -15.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MH20161507"
+			(at 0 -17.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Arducam"
+			(at 0 -20.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "lens holder M12 S-mount mechanical"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "LensHolder_M12_20mm_0_1"
+			(rectangle (start -5.08 5.08) (end 5.08 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))
+			(circle (center 0 0) (radius 3.81) (stroke (width 0.254) (type default)) (fill (type none)))
+			(circle (center -6.35 0) (radius 0.635) (stroke (width 0.254) (type default)) (fill (type none)))
+			(circle (center 6.35 0) (radius 0.635) (stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy -5.08 1.27) (xy -7.62 1.27) (xy -7.62 -1.27) (xy -5.08 -1.27)) (stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 5.08 1.27) (xy 7.62 1.27) (xy 7.62 -1.27) (xy 5.08 -1.27)) (stroke (width 0.254) (type default)) (fill (type none)))
+		)
+		(embedded_fonts no)
+	)
 	(symbol "OV9281"
 		(exclude_from_sim no)
 		(in_bom yes)

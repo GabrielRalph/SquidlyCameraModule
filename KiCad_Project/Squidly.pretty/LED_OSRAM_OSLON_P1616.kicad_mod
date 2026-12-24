@@ -155,4 +155,9 @@
 		(solder_paste_margin -0.05)
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/3dmodels/OSRAM_SFH_4171S.step"
+		(offset (xyz 0 0 0.85))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
 )

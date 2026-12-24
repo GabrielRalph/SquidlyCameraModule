@@ -24,6 +24,7 @@ OV9281 image sensor → MIPI CSI-2 → CYUSB3065 (CX3) → USB-C, with IR LED il
 | U4 | LP3984, LDO | `Power` |
 | U5, U11 | TLV755P, LDO | `Power` |
 | U6 | OV9281, image sensor | `Sensor` |
+| Lens holder (H3, H4) | Arducam M12 holders, drawings for 9 models. The library part `LensHolder_M12_20mm` is **MH20161507** (PDF page 4: 16 x 16 mm, 7 mm tall, holes 20 mm apart) | `Sensor` |
 | U7 | CYUSB3065 (CX3), MIPI to USB bridge | `USB_Bridge` |
 | U8 | W25Q32JW, SPI flash | `USB_Bridge` |
 | U9 | SN74LVC1G08, AND gate | `IR_LEDs` |
