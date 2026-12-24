@@ -1,0 +1,266 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "b2bc145f-f42b-442c-a3c2-5d35b91807d4")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 135.89 97.79)
+		(size 71.12 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "0cdfa449-21b2-48fb-90ca-2a2f83d8c634")
+		(property "Sheetname" "CX3_Bridge"
+			(at 135.89 97.0784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "4_CX3_Bridge.kicad_sch"
+			(at 135.89 139.0146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Field2" ""
+			(at 135.89 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Squidly_Cam_Mod"
+				(path "/b2bc145f-f42b-442c-a3c2-5d35b91807d4"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 31.75 24.13)
+		(size 73.66 52.07)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "6543198e-0898-4789-9443-e78b96a1cc1d")
+		(property "Sheetname" "USB_Power"
+			(at 31.75 23.4184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "1_USB_Power.kicad_sch"
+			(at 31.75 76.7846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Squidly_Cam_Mod"
+				(path "/b2bc145f-f42b-442c-a3c2-5d35b91807d4"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 135.89 22.86)
+		(size 68.58 54.61)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "7c7a2a67-8591-4729-8e27-41901c275893")
+		(property "Sheetname" "Regulators"
+			(at 135.89 22.1484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "2_Regulators.kicad_sch"
+			(at 135.89 78.0546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Squidly_Cam_Mod"
+				(path "/b2bc145f-f42b-442c-a3c2-5d35b91807d4"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 34.29 147.32)
+		(size 85.09 36.83)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "9fd29f2d-e9f5-4a7a-9ed6-2ab12a9b3253")
+		(property "Sheetname" "IR_LEDs"
+			(at 34.29 146.6084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "5_IR_LEDs.kicad_sch"
+			(at 34.29 184.7346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Field2" ""
+			(at 34.29 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Squidly_Cam_Mod"
+				(path "/b2bc145f-f42b-442c-a3c2-5d35b91807d4"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 33.02 97.79)
+		(size 73.66 38.1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "aa42d89d-76f4-4244-a236-9d4063ec3406")
+		(property "Sheetname" "Sensor"
+			(at 33.02 97.0784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "3_Sensor.kicad_sch"
+			(at 33.02 136.4746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Squidly_Cam_Mod"
+				(path "/b2bc145f-f42b-442c-a3c2-5d35b91807d4"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
