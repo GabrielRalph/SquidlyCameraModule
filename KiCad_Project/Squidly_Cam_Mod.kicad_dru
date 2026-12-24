@@ -11,3 +11,6 @@
 (rule "Fine-pitch chips: via holes may sit 0.2 mm from copper (JLCPCB minimum)"
   (condition "A.intersectsCourtyard('U6') || A.intersectsCourtyard('U7') || A.intersectsArea('Lens holder')")
   (constraint hole_clearance (min 0.2mm)))
+(rule "USB pairs: 0.2 mm between P and N"
+  (condition "A.Type == 'Track' && B.Type == 'Track' && A.NetName == 'USB_*' && AB.isCoupledDiffPair()")
+  (constraint clearance (min 0.2mm)))

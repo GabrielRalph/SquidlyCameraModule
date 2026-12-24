@@ -140,7 +140,7 @@ Result: every value and package matches. One fix: the schematic note said the de
 2. Order from the socket inwards: J1, then U12-U14, then C54/C58/C62/C64, then U10, then the CX3.
 3. Keep the USB 3 pairs short (under 3 in), 90 Ω, over unbroken ground, with a ground cut-out under C54, C58, C62 and C64: FX3-HW p21-23. Space pairs at least 5 trace widths apart: LAYOUT p9.
 4. Clear the leftover tracks around the old J1, R1 and R2.
-5. **TI recommends at least six layers for U10 (HD3 p32), and this board has four.** Four can work with short pairs on an outer layer above solid ground, but it is a risk.
+5. ~~TI recommends at least six layers for U10 (HD3 p32), and this board has four.~~ **Done:** the board now has six layers, see section 11.
 
 **Firmware**
 1. Start the CX3's USB 3 connection only after U10 reports attached (register 0x09, bits 7:6 = 10: HD3 p23). U10 waits about 168 ms by default (HD3 p24). Starting early may drop the link to USB 2.
@@ -185,3 +185,44 @@ If all three capacitors were 20 % low, the 1 ms loss would be about 11 %. Two ca
 **Effects:** recharge from empty to 95 % drops from 43 ms to **26 ms** (3 × 8.6 ms). The peak plug-in current is still 0.77 A, because R19 and R28 set it.
 
 **Checks:** 0 schematic errors, 0 mismatches between schematic and PCB, no numbering gaps, 127 parts in the BOM. PCB rule violations 384 (388 before) and unconnected items 278 (282 before), from the unfinished layout. Every remaining part kept its position. The LED copper areas were refilled, and one leftover track end (under 0.2 mm) at the old C58 was removed.
+
+## 10. P/N swap on TX1 and RX1
+
+| Change | Why |
+|---|---|
+| U12 pins 1/2, 4/5, 6/7 and 9/10: P and N swapped | The socket's pin order then matches U12, so the traces don't cross |
+| U10 pins 14/15 (RX1) and 16/17 (TX1): P and N swapped | Keeps the same order all the way to U10 |
+| C54 and C58 changed places on the board | Matches the new order |
+
+**Why it is allowed:** USB 3 permits P/N reversal on its fast pairs (`SLLA414_USB_high_speed_layout.pdf` p4). U10 does not care about polarity (HD3 p30). The FX3 family corrects it automatically with no firmware change (AN70707 p21). TX2 and RX2 were already in the right order. **The USB 2 pair must never be swapped** (SLLA414 p3).
+
+## 11. Board changed from four to six layers
+
+| Layer | Use |
+|---|---|
+| F.Cu | Parts and fast signals |
+| In1.Cu | Solid ground |
+| In2.Cu | Slow signals and power |
+| In3.Cu | Slow signals and power (run at 90° to In2 where they cross) |
+| In4.Cu | Solid ground |
+| B.Cu | Parts and fast signals |
+
+**Why:** TI recommends at least six layers for U10, in this order (HD3 p32). JLCPCB also includes filled and capped vias from six layers up, which the vias in the J1 and U12 pads need ([source](https://jlcpcb.com/blog/five-via-finishes)).
+
+**Stackup to order: JLC06161H-3313**, 1.6 mm, ENIG, impedance control on ([JLCPCB stackups](https://jlcpcb.com/impedance)). Outer layers sit 0.0994 mm above ground (εr 4.1).
+
+| Setting | Before | Now | Calculated |
+|---|---|---|---|
+| USB pairs, width / gap | 0.247 / 0.15 mm | 0.175 / 0.325 mm | 90 Ω |
+| MIPI pairs, width / gap | 0.183 / 0.15 mm | 0.125 / 0.2 mm | 99 Ω |
+| USB vias, pad / hole | 0.45 / 0.2 mm | 0.3 / 0.2 mm | |
+| Smallest via pad allowed | 0.35 mm | 0.3 mm | |
+| Smallest copper ring allowed | 0.1 mm | 0.05 mm | |
+
+- The USB gap keeps traces at 0.5 mm pitch, the same as the J1 and U12 pads.
+- The other stackup considered, JLC06161H-7628, puts ground 0.21 mm away. A 0.2 / 0.3 mm pair would then be 112 Ω.
+- The 0.2 mm USB traces already drawn (0.3 mm gap) calculate to 84 Ω, 7 % low. They were left as drawn.
+- Impedances come from a 2D field calculation using JLCPCB's published material values. Confirm them in JLCPCB's calculator before ordering.
+- JLCPCB's minimum via pad is hole + 0.1 mm, and it prefers hole + 0.15 mm ([capabilities](https://jlcpcb.com/capabilities/pcb-capabilities)), so 0.35 mm is safer than 0.3 mm.
+
+**Checks:** no part, trace or via moved. No new rule violations, 0 mismatches between schematic and PCB, and the eight via-size errors are gone.
