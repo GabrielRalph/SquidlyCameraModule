@@ -599,8 +599,28 @@
         "pattern": "+2V8"
       },
       {
+        "netclass": "Power",
+        "pattern": "+3V3"
+      },
+      {
         "netclass": "USB (90 Ω)",
         "pattern": "USB_D_*"
+      },
+      {
+        "netclass": "USB (90 Ω)",
+        "pattern": "USB_SS*"
+      },
+      {
+        "netclass": "USB (90 Ω)",
+        "pattern": "USB_MUX_*"
+      },
+      {
+        "netclass": "USB (90 Ω)",
+        "pattern": "USB_TX*"
+      },
+      {
+        "netclass": "USB (90 Ω)",
+        "pattern": "USB_RX*"
       },
       {
         "netclass": "MIPI (100 Ω)",

@@ -1852,7 +1852,7 @@
 		)
 		(uuid "289d0e1c-fb00-40c5-a69d-13c7914529a6")
 	)
-	(text "LED power store: R19 (6.8 ohm) slowly charges the 2.2 mF cap bank (C53-C64, 10 x 220u) from 5 V.\nThe caps then supply the short, strong LED flashes without pulling down the USB supply.\nOn the board half of the caps sit next to D1 and half next to D2, so each LED has about 1.1 mF beside it."
+	(text "LED power store: each LED has its own 0.66 mF cap bank (3 x 220u), slowly charged from 5 V\nthrough its own 13 ohm resistor: R28 for LED 1 (C53, C55, C59), R19 for LED 2 (C60, C61, C63).\nThe caps then supply the short, strong LED flashes without pulling down the USB supply.\nOn the board each bank sits next to its own LED."
 		(exclude_from_sim no)
 		(at 26.162 111.252 0)
 		(effects
@@ -1878,7 +1878,7 @@
 		)
 		(uuid "777d7f18-c6d6-4e39-b661-a721dfe71fa0")
 	)
-	(text "LED current (SFH 4171S, about 3.1 V across it at 0.7 A):\nPer LED = (cap bank voltage - 3.1 V) / 1.8 ohm. Both LEDs flash together.\nThe bank voltage depends on flash time (flash length / frame time):\n5%: bank about 4.5 V, about 0.77 A per LED, 80 mA average from USB\n10%: bank about 4.2 V, about 0.6 A per LED, 120 mA average\n25%: bank about 3.8 V, about 0.37 A per LED, 180 mA average\nStuck on: bank about 3.3 V, about 0.12 A per LED, 250 mA; R19 heat 0.41 W (1 W part)\nFirst flash from a full bank (5 V): up to about 1 A per LED.\nDuring a flash the bank drops about 0.55 V per ms (1.2 A from 2.2 mF),\nso keep each flash short (about 0.5 ms) for steady light."
+	(text "LED current (SFH 4171S, about 3.1 V across it at 0.7 A):\nPer LED = (cap bank voltage - 3.1 V) / 1.8 ohm. Both LEDs flash together.\nThe bank voltage depends on flash time (flash length / frame time):\n5%: bank about 4.5 V, about 0.77 A per LED, 80 mA average from USB\n10%: bank about 4.2 V, about 0.6 A per LED, 120 mA average\n25%: bank about 3.8 V, about 0.37 A per LED, 180 mA average\nStuck on: about 0.13-0.15 A per LED, 0.3 A in total.\nR19 and R28 then get about 0.3 W each (they are 1 W parts)\nFirst flash from a full bank (5 V): up to about 1 A per LED.\nDuring a flash the bank drops about 1.2 V per ms at first (0.77 A from 0.66 mF),\nso the light fades a little during each flash."
 		(exclude_from_sim no)
 		(at 186 140 0)
 		(effects
@@ -1905,12 +1905,6 @@
 		(uuid "f8e7f8ca-cf46-4f86-b627-718929eca521")
 	)
 	(junction
-		(at 96.52 130.81)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0b88a2c7-ca98-4bec-80cf-06adda08ef64")
-	)
-	(junction
 		(at 165.1 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1921,12 +1915,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2f3e1365-592d-4a16-8139-34880c2a3803")
-	)
-	(junction
-		(at 109.22 157.48)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "322149f9-3ed9-41a5-8824-94557a8a512e")
 	)
 	(junction
 		(at 83.82 130.81)
@@ -1951,12 +1939,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "562ad639-5312-4959-8f36-235bbc03b675")
-	)
-	(junction
-		(at 71.12 130.81)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "597397bf-1394-454e-9f95-3c6724bf9d07")
 	)
 	(junction
 		(at 39.37 130.81)
@@ -2001,12 +1983,6 @@
 		(uuid "d2ca034f-b723-42e0-acbc-21c800e89942")
 	)
 	(junction
-		(at 83.82 157.48)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "edb02927-33bb-44ce-a296-7bf8018bb564")
-	)
-	(junction
 		(at 121.92 157.48)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2034,16 +2010,6 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 130.81) (xy 71.12 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0ac3926d-14d0-4fcf-8824-6005ce757b25")
-	)
-	(wire
-		(pts
 			(xy 58.42 157.48) (xy 58.42 161.29)
 		)
 		(stroke
@@ -2051,16 +2017,6 @@
 			(type default)
 		)
 		(uuid "0b555a3a-4137-4561-980a-29837d9000ff")
-	)
-	(wire
-		(pts
-			(xy 109.22 168.91) (xy 109.22 172.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0ed8b5e6-a46a-4ecc-bec5-d1b3417474bf")
 	)
 	(wire
 		(pts
@@ -2131,16 +2087,6 @@
 			(type default)
 		)
 		(uuid "320fe6a5-e360-4010-99cc-c9479286095c")
-	)
-	(wire
-		(pts
-			(xy 96.52 130.81) (xy 96.52 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "370f4606-309b-4923-b995-70e4cb095470")
 	)
 	(wire
 		(pts
@@ -2304,16 +2250,6 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 157.48) (xy 109.22 161.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "709f9032-ee9c-44b1-bad3-c162b73f5a1e")
-	)
-	(wire
-		(pts
 			(xy 148.59 59.69) (xy 148.59 64.77)
 		)
 		(stroke
@@ -2321,16 +2257,6 @@
 			(type default)
 		)
 		(uuid "71503c42-1cc5-4c61-97a6-8e46cf606f16")
-	)
-	(wire
-		(pts
-			(xy 83.82 157.48) (xy 83.82 161.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "75f07fcd-7e66-4199-a413-8761428e4e11")
 	)
 	(wire
 		(pts
@@ -2494,16 +2420,6 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 168.91) (xy 83.82 172.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b4293e5d-52b5-4f13-860b-a54104e9f153")
-	)
-	(wire
-		(pts
 			(xy 109.22 134.62) (xy 109.22 130.81)
 		)
 		(stroke
@@ -2524,16 +2440,6 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 142.24) (xy 71.12 146.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bbdcc41c-9084-40b6-bd12-709d1eeb5d41")
-	)
-	(wire
-		(pts
 			(xy 109.22 146.05) (xy 109.22 142.24)
 		)
 		(stroke
@@ -2541,16 +2447,6 @@
 			(type default)
 		)
 		(uuid "c1cca20f-f5d1-46de-9c56-69b386387a57")
-	)
-	(wire
-		(pts
-			(xy 96.52 142.24) (xy 96.52 146.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c55d0111-7789-4d88-9cf1-ab25f165f779")
 	)
 	(wire
 		(pts
@@ -3166,83 +3062,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 71.12 146.05 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "081f56a2-d02b-4cc0-a18d-4cc7ffa9feb5")
-		(property "Reference" "#PWR0112"
-			(at 71.12 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 71.12 150.114 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 71.12 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 71.12 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 71.12 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "76132aed-6fce-4f0f-a57e-cb34ad981f43")
-		)
-		(instances
-			(project "Squidly_Cam_Mod"
-				(path "/b2bc145f-f42b-442c-a3c2-5d35b91807d4/9fd29f2d-e9f5-4a7a-9ed6-2ab12a9b3253"
-					(reference "#PWR0112")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 121.92 172.72 0)
 		(unit 1)
 		(body_style 1)
@@ -3643,99 +3462,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Polarized")
-		(at 83.82 165.1 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2190bce9-c6e2-4a2f-b06a-01ec701031ce")
-		(property "Reference" "C62"
-			(at 87.63 162.9409 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "220u"
-			(at 87.63 165.4809 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x4.5"
-			(at 84.7852 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 83.82 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Polarized capacitor"
-			(at 83.82 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C20415679"
-			(at 83.82 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "082b9552-43a1-403b-9bc2-6109a881c44d")
-		)
-		(pin "1"
-			(uuid "b0f0cdc9-950e-426a-8a0a-cbc3a664b4ab")
-		)
-		(instances
-			(project "Squidly_Cam_Mod"
-				(path "/b2bc145f-f42b-442c-a3c2-5d35b91807d4/9fd29f2d-e9f5-4a7a-9ed6-2ab12a9b3253"
-					(reference "C62")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+1V8")
 		(at 81.28 24.13 0)
 		(unit 1)
@@ -3877,7 +3603,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C48277"
+		(property "LCSC" "C621292"
 			(at 49.53 128.016 0)
 			(hide yes)
 			(show_name no)
@@ -3898,83 +3624,6 @@
 			(project "Squidly_Cam_Mod"
 				(path "/b2bc145f-f42b-442c-a3c2-5d35b91807d4/9fd29f2d-e9f5-4a7a-9ed6-2ab12a9b3253"
 					(reference "R28")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 96.52 146.05 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3171ab0a-8c57-4c68-aed9-4c44f46f178e")
-		(property "Reference" "#PWR0126"
-			(at 96.52 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 96.52 150.114 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 96.52 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 96.52 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 96.52 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e79ac854-4f57-4745-8d9e-29ca6e3b1a27")
-		)
-		(instances
-			(project "Squidly_Cam_Mod"
-				(path "/b2bc145f-f42b-442c-a3c2-5d35b91807d4/9fd29f2d-e9f5-4a7a-9ed6-2ab12a9b3253"
-					(reference "#PWR0126")
 					(unit 1)
 				)
 			)
@@ -4052,83 +3701,6 @@
 			(project "Squidly_Cam_Mod"
 				(path "/b2bc145f-f42b-442c-a3c2-5d35b91807d4/9fd29f2d-e9f5-4a7a-9ed6-2ab12a9b3253"
 					(reference "#PWR0131")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 83.82 172.72 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3e96a1fa-0d02-4d3f-b2d6-cb200e3dd5d1")
-		(property "Reference" "#PWR0130"
-			(at 83.82 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 83.82 176.784 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 83.82 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 83.82 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 83.82 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "896676ce-0182-4e46-9d3b-9b853d1b425d")
-		)
-		(instances
-			(project "Squidly_Cam_Mod"
-				(path "/b2bc145f-f42b-442c-a3c2-5d35b91807d4/9fd29f2d-e9f5-4a7a-9ed6-2ab12a9b3253"
-					(reference "#PWR0130")
 					(unit 1)
 				)
 			)
@@ -4839,176 +4411,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Polarized")
-		(at 109.22 165.1 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7d305c94-ff96-44c2-a793-d66337374a36")
-		(property "Reference" "C64"
-			(at 113.03 162.9409 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "220u"
-			(at 113.03 165.4809 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x4.5"
-			(at 110.1852 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 109.22 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Polarized capacitor"
-			(at 109.22 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C20415679"
-			(at 109.22 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "f03ce3e1-fa13-4ddd-8260-ff57235a80b1")
-		)
-		(pin "1"
-			(uuid "c73444b6-8639-4635-b9f1-380611067410")
-		)
-		(instances
-			(project "Squidly_Cam_Mod"
-				(path "/b2bc145f-f42b-442c-a3c2-5d35b91807d4/9fd29f2d-e9f5-4a7a-9ed6-2ab12a9b3253"
-					(reference "C64")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 109.22 172.72 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7e3cc454-99db-4923-b6e5-5ab8315fbe00")
-		(property "Reference" "#PWR0132"
-			(at 109.22 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 109.22 176.784 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 109.22 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 109.22 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 109.22 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "cde289c7-8fd6-4352-b198-3654c00669b5")
-		)
-		(instances
-			(project "Squidly_Cam_Mod"
-				(path "/b2bc145f-f42b-442c-a3c2-5d35b91807d4/9fd29f2d-e9f5-4a7a-9ed6-2ab12a9b3253"
-					(reference "#PWR0132")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 148.59 68.58 0)
 		(unit 1)
@@ -5164,7 +4566,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C48277"
+		(property "LCSC" "C621292"
 			(at 49.53 154.686 0)
 			(hide yes)
 			(show_name no)
@@ -5369,99 +4771,6 @@
 			(project "Squidly_Cam_Mod"
 				(path "/b2bc145f-f42b-442c-a3c2-5d35b91807d4/9fd29f2d-e9f5-4a7a-9ed6-2ab12a9b3253"
 					(reference "C65")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Polarized")
-		(at 71.12 138.43 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8fa90d6d-7828-4c90-96bb-3853bd62cb06")
-		(property "Reference" "C54"
-			(at 74.93 136.2709 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "220u"
-			(at 74.93 138.8109 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x4.5"
-			(at 72.0852 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 71.12 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Polarized capacitor"
-			(at 71.12 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C20415679"
-			(at 71.12 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "d001fe2d-f558-454d-b799-c1e91d2fa8ed")
-		)
-		(pin "1"
-			(uuid "dbcd809f-98b9-4d69-9943-9f5f21387da0")
-		)
-		(instances
-			(project "Squidly_Cam_Mod"
-				(path "/b2bc145f-f42b-442c-a3c2-5d35b91807d4/9fd29f2d-e9f5-4a7a-9ed6-2ab12a9b3253"
-					(reference "C54")
 					(unit 1)
 				)
 			)
@@ -6491,99 +5800,6 @@
 			(project "Squidly_Cam_Mod"
 				(path "/b2bc145f-f42b-442c-a3c2-5d35b91807d4/9fd29f2d-e9f5-4a7a-9ed6-2ab12a9b3253"
 					(reference "C63")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Polarized")
-		(at 96.52 138.43 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c35abd5a-b595-4bef-957a-bf1d14edd6f9")
-		(property "Reference" "C58"
-			(at 100.33 136.2709 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "220u"
-			(at 100.33 138.8109 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x4.5"
-			(at 97.4852 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 96.52 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Polarized capacitor"
-			(at 96.52 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C20415679"
-			(at 96.52 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "6244e532-3a79-48bd-a3d3-9099bf4df96c")
-		)
-		(pin "1"
-			(uuid "ed237a11-38ec-4f6c-b914-78ac18b81644")
-		)
-		(instances
-			(project "Squidly_Cam_Mod"
-				(path "/b2bc145f-f42b-442c-a3c2-5d35b91807d4/9fd29f2d-e9f5-4a7a-9ed6-2ab12a9b3253"
-					(reference "C58")
 					(unit 1)
 				)
 			)

@@ -3426,7 +3426,7 @@
 	)
 	(text "R14-R16: set the CX3's start-up mode\n(load its program from the flash chip U8)."
 		(exclude_from_sim no)
-		(at 89.662 131.572 0)
+		(at 68 131.572 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3462,6 +3462,19 @@
 			(justify left top)
 		)
 		(uuid "8dc32297-ecf1-49db-952f-753dcc261b5f")
+	)
+	(text "SSTX/SSRX: USB 3 SuperSpeed pairs, go to U10 on sheet 6."
+		(exclude_from_sim no)
+		(at 46 140 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(italic yes)
+				(color 0 90 160 1)
+			)
+			(justify left top)
+		)
+		(uuid "90f34ef3-a538-46dc-84ae-da9ecaa346b8")
 	)
 	(text "Y2: 19.2 MHz main clock for the CX3."
 		(exclude_from_sim no)
@@ -3903,20 +3916,12 @@
 		(uuid "1b1fe17b-d3d0-45cf-935e-dcfade2ba1da")
 	)
 	(no_connect
-		(at 135.89 137.16)
-		(uuid "1c3cfc69-d729-4689-9beb-8d2957f8cd64")
-	)
-	(no_connect
 		(at 135.89 167.64)
 		(uuid "1e30dcea-5b79-464b-ab35-1840ae200c3d")
 	)
 	(no_connect
 		(at 181.61 91.44)
 		(uuid "201c46be-84dd-400e-8822-0a3e5ff68add")
-	)
-	(no_connect
-		(at 135.89 132.08)
-		(uuid "25827226-d7f1-4b00-8edf-54162abec062")
 	)
 	(no_connect
 		(at 181.61 116.84)
@@ -3979,10 +3984,6 @@
 		(uuid "8f77d1f4-2da0-44f1-ba75-9fef2c738af8")
 	)
 	(no_connect
-		(at 135.89 129.54)
-		(uuid "a0b90b3a-d40c-4151-8156-12e60580c720")
-	)
-	(no_connect
 		(at 181.61 157.48)
 		(uuid "af1472f8-4391-4ab2-87a6-15a05e15fd4a")
 	)
@@ -4017,10 +4018,6 @@
 	(no_connect
 		(at 181.61 134.62)
 		(uuid "f8946130-6b96-4ca2-a22a-8516a956b4b2")
-	)
-	(no_connect
-		(at 135.89 134.62)
-		(uuid "fb55b981-58d5-4dee-baf9-2e5270758785")
 	)
 	(no_connect
 		(at 181.61 106.68)
@@ -4609,6 +4606,16 @@
 			(type default)
 		)
 		(uuid "4c3c14e7-65cc-4d54-aee1-5b2f43870893")
+	)
+	(wire
+		(pts
+			(xy 135.89 129.54) (xy 130.81 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c68ef36-409a-40b9-988e-baba92e5983d")
 	)
 	(wire
 		(pts
@@ -5372,6 +5379,16 @@
 	)
 	(wire
 		(pts
+			(xy 135.89 132.08) (xy 130.81 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a10d63a2-562a-4120-a9fe-b0ab4607d37d")
+	)
+	(wire
+		(pts
 			(xy 185.42 60.96) (xy 233.68 60.96)
 		)
 		(stroke
@@ -5499,6 +5516,16 @@
 			(type default)
 		)
 		(uuid "b10081d3-a8ce-481e-b474-99e98be6feaa")
+	)
+	(wire
+		(pts
+			(xy 135.89 137.16) (xy 130.81 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b38c4085-a9dd-4e19-865c-256c87996cb8")
 	)
 	(wire
 		(pts
@@ -6122,6 +6149,16 @@
 	)
 	(wire
 		(pts
+			(xy 135.89 134.62) (xy 130.81 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f1d6aacc-533c-415c-b36b-def73646b2c3")
+	)
+	(wire
+		(pts
 			(xy 50.8 99.06) (xy 50.8 100.33)
 		)
 		(stroke
@@ -6308,6 +6345,30 @@
 			)
 		)
 	)
+	(global_label "USB_SSRX_P"
+		(shape bidirectional)
+		(at 130.81 132.08 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7601f05b-7ad6-48aa-8845-6a84f3c09729")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 130.81 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "MIPI_D0_N"
 		(shape input)
 		(at 130.81 101.6 180)
@@ -6356,6 +6417,30 @@
 			)
 		)
 	)
+	(global_label "USB_SSRX_N"
+		(shape bidirectional)
+		(at 130.81 129.54 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "99393295-d451-4b64-badc-466c87eb49c4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 130.81 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "MIPI_CLK_P"
 		(shape input)
 		(at 130.81 88.9 180)
@@ -6369,6 +6454,30 @@
 		(uuid "9a23175c-a6a9-4650-a0f7-12cffea56c94")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 117.1205 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "USB_SSTX_N"
+		(shape bidirectional)
+		(at 130.81 134.62 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a05c89c6-5b1b-4c0c-9280-f96d1b44c1e6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 130.81 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6441,6 +6550,30 @@
 		(uuid "c11c47db-2c6a-487c-95d7-c7d05ea9fca4")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 118.2091 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "USB_SSTX_P"
+		(shape bidirectional)
+		(at 130.81 137.16 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d5683d54-9ec3-44a3-93f7-8df43add240a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 130.81 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

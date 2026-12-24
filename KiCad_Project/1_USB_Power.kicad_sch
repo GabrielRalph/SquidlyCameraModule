@@ -5,7 +5,7 @@
 	(uuid "17d0550a-3e60-46be-a5f6-d6f0c6239c5b")
 	(paper "A4")
 	(lib_symbols
-		(symbol "Connector:USB_C_Receptacle_USB2.0_16P"
+		(symbol "Connector:USB_C_Receptacle"
 			(pin_names
 				(offset 1.016)
 			)
@@ -15,23 +15,25 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "J"
-				(at 0 22.225 0)
+				(at -10.16 29.21 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left)
 				)
 			)
-			(property "Value" "USB_C_Receptacle_USB2.0_16P"
-				(at 0 19.685 0)
+			(property "Value" "USB_C_Receptacle"
+				(at 10.16 29.21 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify right)
 				)
 			)
 			(property "Footprint" ""
@@ -56,7 +58,7 @@
 					)
 				)
 			)
-			(property "Description" "USB 2.0-only 16P Type-C Receptacle connector"
+			(property "Description" "USB Full-Featured Type-C Receptacle connector"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -67,7 +69,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "usb universal serial bus type-C USB2.0"
+			(property "ki_keywords" "usb universal serial bus type-C full-featured"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -89,10 +91,10 @@
 					)
 				)
 			)
-			(symbol "USB_C_Receptacle_USB2.0_16P_0_0"
+			(symbol "USB_C_Receptacle_0_0"
 				(rectangle
-					(start -0.254 -17.78)
-					(end 0.254 -16.764)
+					(start -0.254 -35.56)
+					(end 0.254 -34.544)
 					(stroke
 						(width 0)
 						(type default)
@@ -102,8 +104,41 @@
 					)
 				)
 				(rectangle
-					(start 10.16 15.494)
-					(end 9.144 14.986)
+					(start 10.16 25.654)
+					(end 9.144 25.146)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 10.16 20.574)
+					(end 9.144 20.066)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 10.16 18.034)
+					(end 9.144 17.526)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 10.16 12.954)
+					(end 9.144 12.446)
 					(stroke
 						(width 0)
 						(type default)
@@ -135,8 +170,8 @@
 					)
 				)
 				(rectangle
-					(start 10.16 2.794)
-					(end 9.144 2.286)
+					(start 10.16 5.334)
+					(end 9.144 4.826)
 					(stroke
 						(width 0)
 						(type default)
@@ -168,8 +203,8 @@
 					)
 				)
 				(rectangle
-					(start 10.16 -4.826)
-					(end 9.144 -5.334)
+					(start 10.16 -7.366)
+					(end 9.144 -7.874)
 					(stroke
 						(width 0)
 						(type default)
@@ -179,8 +214,8 @@
 					)
 				)
 				(rectangle
-					(start 10.16 -12.446)
-					(end 9.144 -12.954)
+					(start 10.16 -9.906)
+					(end 9.144 -10.414)
 					(stroke
 						(width 0)
 						(type default)
@@ -200,11 +235,66 @@
 						(type none)
 					)
 				)
-			)
-			(symbol "USB_C_Receptacle_USB2.0_16P_0_1"
 				(rectangle
-					(start -10.16 17.78)
-					(end 10.16 -17.78)
+					(start 10.16 -17.526)
+					(end 9.144 -18.034)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 10.16 -22.606)
+					(end 9.144 -23.114)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 10.16 -25.146)
+					(end 9.144 -25.654)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 10.16 -30.226)
+					(end 9.144 -30.734)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 10.16 -32.766)
+					(end 9.144 -33.274)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "USB_C_Receptacle_0_1"
+				(rectangle
+					(start -10.16 27.94)
+					(end 10.16 -35.56)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -320,6 +410,8 @@
 						(type none)
 					)
 				)
+			)
+			(symbol "USB_C_Receptacle_1_1"
 				(circle
 					(center -2.54 1.143)
 					(radius 0.635)
@@ -401,10 +493,8 @@
 						(type outline)
 					)
 				)
-			)
-			(symbol "USB_C_Receptacle_USB2.0_16P_1_1"
 				(pin passive line
-					(at 0 -22.86 90)
+					(at 0 -40.64 90)
 					(length 5.08)
 					(name "GND"
 						(effects
@@ -421,8 +511,44 @@
 						)
 					)
 				)
+				(pin bidirectional line
+					(at 15.24 -10.16 180)
+					(length 5.08)
+					(name "TX1+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 -7.62 180)
+					(length 5.08)
+					(name "TX1-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
 				(pin passive line
-					(at 15.24 15.24 180)
+					(at 15.24 25.4 180)
 					(length 5.08)
 					(name "VBUS"
 						(effects
@@ -440,7 +566,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 15.24 10.16 180)
+					(at 15.24 20.32 180)
 					(length 5.08)
 					(name "CC1"
 						(effects
@@ -458,7 +584,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 15.24 -2.54 180)
+					(at 15.24 7.62 180)
 					(length 5.08)
 					(name "D+"
 						(effects
@@ -476,7 +602,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 15.24 2.54 180)
+					(at 15.24 12.7 180)
 					(length 5.08)
 					(name "D-"
 						(effects
@@ -494,7 +620,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 15.24 -12.7 180)
+					(at 15.24 -30.48 180)
 					(length 5.08)
 					(name "SBU1"
 						(effects
@@ -512,7 +638,7 @@
 					)
 				)
 				(pin passive line
-					(at 15.24 15.24 180)
+					(at 15.24 25.4 180)
 					(length 5.08)
 					(hide yes)
 					(name "VBUS"
@@ -530,8 +656,44 @@
 						)
 					)
 				)
+				(pin bidirectional line
+					(at 15.24 -15.24 180)
+					(length 5.08)
+					(name "RX2-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 -17.78 180)
+					(length 5.08)
+					(name "RX2+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
 				(pin passive line
-					(at 0 -22.86 90)
+					(at 0 -40.64 90)
 					(length 5.08)
 					(hide yes)
 					(name "GND"
@@ -550,7 +712,7 @@
 					)
 				)
 				(pin passive line
-					(at 0 -22.86 90)
+					(at 0 -40.64 90)
 					(length 5.08)
 					(hide yes)
 					(name "GND"
@@ -568,8 +730,44 @@
 						)
 					)
 				)
+				(pin bidirectional line
+					(at 15.24 -25.4 180)
+					(length 5.08)
+					(name "TX2+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 -22.86 180)
+					(length 5.08)
+					(name "TX2-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
 				(pin passive line
-					(at 15.24 15.24 180)
+					(at 15.24 25.4 180)
 					(length 5.08)
 					(hide yes)
 					(name "VBUS"
@@ -588,7 +786,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 15.24 7.62 180)
+					(at 15.24 17.78 180)
 					(length 5.08)
 					(name "CC2"
 						(effects
@@ -606,7 +804,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 15.24 -5.08 180)
+					(at 15.24 5.08 180)
 					(length 5.08)
 					(name "D+"
 						(effects
@@ -624,7 +822,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 15.24 0 180)
+					(at 15.24 10.16 180)
 					(length 5.08)
 					(name "D-"
 						(effects
@@ -642,7 +840,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 15.24 -15.24 180)
+					(at 15.24 -33.02 180)
 					(length 5.08)
 					(name "SBU2"
 						(effects
@@ -660,7 +858,7 @@
 					)
 				)
 				(pin passive line
-					(at 15.24 15.24 180)
+					(at 15.24 25.4 180)
 					(length 5.08)
 					(hide yes)
 					(name "VBUS"
@@ -678,8 +876,44 @@
 						)
 					)
 				)
+				(pin bidirectional line
+					(at 15.24 0 180)
+					(length 5.08)
+					(name "RX1-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 -2.54 180)
+					(length 5.08)
+					(name "RX1+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
 				(pin passive line
-					(at 0 -22.86 90)
+					(at 0 -40.64 90)
 					(length 5.08)
 					(hide yes)
 					(name "GND"
@@ -698,7 +932,7 @@
 					)
 				)
 				(pin passive line
-					(at -7.62 -22.86 90)
+					(at -7.62 -40.64 90)
 					(length 5.08)
 					(name "SHIELD"
 						(effects
@@ -999,146 +1233,6 @@
 				)
 			)
 			(symbol "Polyfuse_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Device:R"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at 2.032 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "R"
-				(at 0 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at -1.778 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Resistor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "R res resistor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "R_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "R_0_1"
-				(rectangle
-					(start -1.016 -2.54)
-					(end 1.016 2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "R_1_1"
 				(pin passive line
 					(at 0 3.81 270)
 					(length 1.27)
@@ -2150,7 +2244,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "USB input: brings 5 V power and data in from the computer.\nF1 fuse cuts off if too much current flows.\nU1 protects the data lines from static shocks.\nR1/R2 tell the computer this is a USB device.\nC1/C2 smooth the 5 V supply."
+	(text "USB input: brings 5 V power and data in from the computer.\nF1 fuse cuts off if too much current flows.\nU1 protects the data lines from static shocks.\nJ1 is a 24-pin USB 3 socket. CC1/CC2 and the SuperSpeed pairs (TX1/RX1, TX2/RX2)\ngo to U10 on sheet 6, which tells the computer this is a USB device.\nC1/C2 smooth the 5 V supply."
 		(exclude_from_sim no)
 		(at 45 38 0)
 		(effects
@@ -2163,7 +2257,7 @@
 		)
 		(uuid "719a8ea6-0819-4e24-a621-a33d53cd312c")
 	)
-	(text "USB power budget (from 5 V):\nElectronics (sensor, CX3, regulators): about 145 mA.\nIR LEDs, average: about 80 mA at 5% flash time, 120 mA at 10%, 180 mA at 25%.\nIf the LEDs were stuck on, R19 limits them to about 250 mA.\nTotal: about 0.23-0.33 A in normal use, about 0.4 A worst case.\nA USB 2.0 port gives 0.5 A. F1 (750 mA) only trips on a real fault.\nAt plug-in the LED cap bank charges through R19:\nup to 0.74 A, falling to almost nothing in about 30 ms."
+	(text "USB power budget (from 5 V):\nElectronics (sensor, CX3, regulators, USB-C switch): about 150 mA.\nIR LEDs, average: about 80 mA at 5% flash time, 120 mA at 10%, 180 mA at 25%.\nIf the LEDs were stuck on, R19 and R28 limit them to about 0.3 A in total.\nTotal: about 0.23-0.33 A in normal use, about 0.45 A worst case.\nA USB 3 port gives 0.9 A, a USB 2.0 port 0.5 A. F1 (750 mA) only trips on a real fault.\nAt plug-in the two LED cap banks charge through R19 and R28:\nup to 0.77 A in total, falling to almost nothing in about 26 ms."
 		(exclude_from_sim no)
 		(at 175 100 0)
 		(effects
@@ -2189,7 +2283,7 @@
 		(uuid "3dc8d57f-ad00-4ab1-9379-6391ae0601f1")
 	)
 	(junction
-		(at 74.93 123.19)
+		(at 74.93 151.13)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "400a5f02-2374-4dd6-8852-6c847f9b7abc")
@@ -2231,7 +2325,7 @@
 		(uuid "6db07af1-b3c3-4268-899e-9017c06018c0")
 	)
 	(junction
-		(at 74.93 119.38)
+		(at 74.93 147.32)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6ee98a5f-c164-47ea-a642-bb218aff9e74")
@@ -2267,29 +2361,17 @@
 		(uuid "b8f51787-93ff-48a3-a2d7-39345d93c00c")
 	)
 	(junction
-		(at 113.03 78.74)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c456f683-38b6-4d66-99bb-9ca4a4b8e642")
-	)
-	(junction
-		(at 113.03 96.52)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ca9044ab-e52d-4f74-a46e-4d5612067180")
-	)
-	(junction
 		(at 134.62 60.96)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f429c536-43b2-480a-8091-9d84b84850af")
 	)
 	(no_connect
-		(at 90.17 101.6)
+		(at 90.17 129.54)
 		(uuid "1350958e-bfc1-4472-b8df-11c3104b0bac")
 	)
 	(no_connect
-		(at 90.17 99.06)
+		(at 90.17 127)
 		(uuid "a0bda006-2b8f-4057-95f4-442394adfc72")
 	)
 	(wire
@@ -2301,6 +2383,16 @@
 			(type default)
 		)
 		(uuid "01cfbbcb-a7ae-4633-b4d8-282c31bd8cb4")
+	)
+	(wire
+		(pts
+			(xy 90.17 121.92) (xy 93.98 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02024a60-f2f7-46e6-80eb-11f78b64799b")
 	)
 	(wire
 		(pts
@@ -2324,7 +2416,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 109.22) (xy 67.31 119.38)
+			(xy 67.31 137.16) (xy 67.31 147.32)
 		)
 		(stroke
 			(width 0)
@@ -2354,7 +2446,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 119.38) (xy 74.93 119.38)
+			(xy 67.31 147.32) (xy 74.93 147.32)
 		)
 		(stroke
 			(width 0)
@@ -2364,7 +2456,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 121.92) (xy 81.28 123.19)
+			(xy 81.28 149.86) (xy 81.28 151.13)
 		)
 		(stroke
 			(width 0)
@@ -2414,16 +2506,6 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 78.74) (xy 104.14 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "332b643e-65bc-4438-8707-f5e930cd9584")
-	)
-	(wire
-		(pts
 			(xy 120.65 81.28) (xy 130.81 81.28)
 		)
 		(stroke
@@ -2444,7 +2526,17 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 123.19) (xy 74.93 123.19)
+			(xy 90.17 106.68) (xy 93.98 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3a95a5ff-4c91-49ec-9614-a3a00b92c1da")
+	)
+	(wire
+		(pts
+			(xy 81.28 151.13) (xy 74.93 151.13)
 		)
 		(stroke
 			(width 0)
@@ -2474,6 +2566,16 @@
 	)
 	(wire
 		(pts
+			(xy 90.17 111.76) (xy 93.98 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "459da9ea-3e5d-42da-8cbe-a6745f6bfd92")
+	)
+	(wire
+		(pts
 			(xy 93.98 85.09) (xy 92.71 85.09)
 		)
 		(stroke
@@ -2484,7 +2586,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 119.38) (xy 74.93 123.19)
+			(xy 74.93 147.32) (xy 74.93 151.13)
 		)
 		(stroke
 			(width 0)
@@ -2504,13 +2606,23 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 109.22) (xy 74.93 119.38)
+			(xy 74.93 137.16) (xy 74.93 147.32)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "6aba0dbb-d891-435c-bb7e-0a30a1639507")
+	)
+	(wire
+		(pts
+			(xy 90.17 78.74) (xy 93.98 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "72d4f886-d882-46a0-85b4-a95fe2946f3a")
 	)
 	(wire
 		(pts
@@ -2534,7 +2646,7 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 119.38) (xy 74.93 119.38)
+			(xy 113.03 147.32) (xy 74.93 147.32)
 		)
 		(stroke
 			(width 0)
@@ -2584,7 +2696,7 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 96.52) (xy 113.03 119.38)
+			(xy 113.03 96.52) (xy 113.03 147.32)
 		)
 		(stroke
 			(width 0)
@@ -2604,23 +2716,13 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 76.2) (xy 113.03 78.74)
+			(xy 90.17 99.06) (xy 93.98 99.06)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9fedbc2f-bf5d-4eac-9e3a-f8d1b04f6b4c")
-	)
-	(wire
-		(pts
-			(xy 90.17 76.2) (xy 95.25 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a3123cd5-89be-4e00-83cb-dc5562486789")
+		(uuid "a08b072a-aa2f-4959-8f4b-7ebad2a7053e")
 	)
 	(wire
 		(pts
@@ -2631,6 +2733,16 @@
 			(type default)
 		)
 		(uuid "a54b0436-9d9c-4d4b-8835-fc5675ec116b")
+	)
+	(wire
+		(pts
+			(xy 90.17 96.52) (xy 93.98 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aebefd67-d784-4dce-9202-ca0869fe956f")
 	)
 	(wire
 		(pts
@@ -2684,16 +2796,6 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 78.74) (xy 113.03 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b76bd1a6-bf48-4458-8f22-40fb2b952502")
-	)
-	(wire
-		(pts
 			(xy 109.22 62.23) (xy 109.22 63.5)
 		)
 		(stroke
@@ -2711,16 +2813,6 @@
 			(type default)
 		)
 		(uuid "bdde41e5-3014-4ffc-83f3-c4ade9617d14")
-	)
-	(wire
-		(pts
-			(xy 113.03 78.74) (xy 111.76 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c60353b3-527d-40bb-a825-66802865dc7d")
 	)
 	(wire
 		(pts
@@ -2784,6 +2876,16 @@
 	)
 	(wire
 		(pts
+			(xy 90.17 114.3) (xy 93.98 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dea4fc81-1834-4dfa-be92-442a7a3536d5")
+	)
+	(wire
+		(pts
 			(xy 134.62 64.77) (xy 134.62 63.5)
 		)
 		(stroke
@@ -2844,6 +2946,16 @@
 	)
 	(wire
 		(pts
+			(xy 90.17 104.14) (xy 93.98 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec5d7fc0-a0e1-47af-9bdf-3dc94c768526")
+	)
+	(wire
+		(pts
 			(xy 149.86 73.66) (xy 149.86 77.47)
 		)
 		(stroke
@@ -2864,13 +2976,71 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 76.2) (xy 113.03 76.2)
+			(xy 90.17 76.2) (xy 93.98 76.2)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ffc8dbce-9982-4cd0-8453-44ce93507194")
+		(uuid "f3bb7025-d8ca-4686-a831-8c8ca0353d4b")
+	)
+	(wire
+		(pts
+			(xy 90.17 119.38) (xy 93.98 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f60bfb0a-74c9-4342-bbb8-7b971199108f")
+	)
+	(global_label "USB_CC2"
+		(shape bidirectional)
+		(at 93.98 78.74 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "095962dd-85bc-4f50-ab79-66c14a22fba2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 93.98 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "USB_RX2_N"
+		(shape bidirectional)
+		(at 93.98 111.76 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2de84a0d-b431-45d6-aa4b-64a9f2b489d6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 93.98 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 	)
 	(global_label "USB_D_N"
 		(shape input)
@@ -2896,6 +3066,126 @@
 			)
 		)
 	)
+	(global_label "USB_TX2_N"
+		(shape bidirectional)
+		(at 93.98 119.38 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "39d8ccc7-ec39-4e09-8be0-f9e462f0488e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 93.98 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "USB_RX2_P"
+		(shape bidirectional)
+		(at 93.98 114.3 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "54a0ebae-aa47-4a89-9a13-a8d461ed8c5b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 93.98 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "USB_TX1_P"
+		(shape bidirectional)
+		(at 93.98 106.68 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "651eda62-6f63-4112-8bbb-ebe436a3bd21")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 93.98 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "USB_TX2_P"
+		(shape bidirectional)
+		(at 93.98 121.92 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "71b4cade-6691-421f-a852-7956d9518fc8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 93.98 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "USB_RX1_N"
+		(shape bidirectional)
+		(at 93.98 96.52 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "787ed3e2-2af1-4c82-bda5-8bc9e40f666d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 93.98 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "USB_D_P"
 		(shape input)
 		(at 93.98 90.17 0)
@@ -2909,6 +3199,78 @@
 		(uuid "99753577-f28b-4888-9871-99e9f70d95ce")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 105.2504 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "USB_RX1_P"
+		(shape bidirectional)
+		(at 93.98 99.06 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9e533e33-1696-490e-89c3-2edc93638145")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 93.98 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "USB_CC1"
+		(shape bidirectional)
+		(at 93.98 76.2 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a41b99eb-3558-4561-a93d-12cf9349b71b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 93.98 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "USB_TX1_N"
+		(shape bidirectional)
+		(at 93.98 104.14 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f0e66fe1-dc7e-492a-b315-75f48933f65f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 93.98 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3354,99 +3716,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 107.95 78.74 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7a5ec185-09d9-477b-96bd-90ea723578d7")
-		(property "Reference" "R2"
-			(at 107.95 72.39 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "5.1k"
-			(at 107.95 74.93 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 107.95 80.518 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 107.95 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 107.95 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C23186"
-			(at 107.95 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3f8763fc-8234-438b-aca1-3f7d3933dcd7")
-		)
-		(pin "2"
-			(uuid "b6c32641-0941-493b-aaad-5824a2f8c777")
-		)
-		(instances
-			(project "Squidly_Cam_Mod"
-				(path "/b2bc145f-f42b-442c-a3c2-5d35b91807d4/6543198e-0898-4789-9443-e78b96a1cc1d"
-					(reference "R2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
-		(at 74.93 123.19 0)
+		(at 74.93 151.13 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3457,7 +3728,7 @@
 		(fields_autoplaced yes)
 		(uuid "8baff205-ffbf-4206-8485-07890dc516ac")
 		(property "Reference" "#PWR03"
-			(at 74.93 129.54 0)
+			(at 74.93 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3468,7 +3739,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 74.93 128.27 0)
+			(at 74.93 156.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3478,7 +3749,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 74.93 123.19 0)
+			(at 74.93 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3489,7 +3760,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 74.93 123.19 0)
+			(at 74.93 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3500,7 +3771,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 74.93 123.19 0)
+			(at 74.93 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3524,7 +3795,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 81.28 121.92 0)
+		(at 81.28 149.86 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3535,7 +3806,7 @@
 		(fields_autoplaced yes)
 		(uuid "94b35aab-988f-4877-8dd3-c1db68776b36")
 		(property "Reference" "#FLG03"
-			(at 81.28 120.015 0)
+			(at 81.28 147.955 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3546,7 +3817,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 81.28 116.84 0)
+			(at 81.28 144.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3556,7 +3827,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 81.28 121.92 0)
+			(at 81.28 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3567,7 +3838,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 81.28 121.92 0)
+			(at 81.28 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3578,7 +3849,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 81.28 121.92 0)
+			(at 81.28 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3595,142 +3866,6 @@
 			(project "Squidly_Cam_Mod"
 				(path "/b2bc145f-f42b-442c-a3c2-5d35b91807d4/6543198e-0898-4789-9443-e78b96a1cc1d"
 					(reference "#FLG03")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:USB_C_Receptacle_USB2.0_16P")
-		(at 74.93 86.36 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "aaf45d5a-d8f5-4deb-a075-d0b72a47eb3a")
-		(property "Reference" "J1"
-			(at 74.93 63.5 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "USB_C_Receptacle_USB2.0_16P"
-			(at 74.93 66.04 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Squidly:USB_C_SHOUHAN_TYPE-C-16P-QTWT"
-			(at 78.74 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.usb.org/sites/default/files/documents/usb_type-c.zip"
-			(at 78.74 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "USB 2.0-only 16P Type-C Receptacle connector"
-			(at 74.93 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C5187472"
-			(at 74.93 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "A4"
-			(uuid "79574e4d-9d70-4ba2-a2ad-b2bda1445cd3")
-		)
-		(pin "A8"
-			(uuid "821191ec-aa08-4a5a-abfb-29012945f18f")
-		)
-		(pin "B6"
-			(uuid "a0bd06dc-4fe7-4831-a0d1-0fa583ddc778")
-		)
-		(pin "A5"
-			(uuid "6389034e-ce46-4c06-9995-e825d9782465")
-		)
-		(pin "B4"
-			(uuid "2f32d67b-967d-4792-9c4c-b22714c13a43")
-		)
-		(pin "B1"
-			(uuid "f19c04f9-febf-41df-8ae9-67058bb6deec")
-		)
-		(pin "B9"
-			(uuid "81efbfdb-3c3d-4dad-b230-4f9a433910d8")
-		)
-		(pin "B7"
-			(uuid "d92d0331-8174-47bd-94a2-da99746535c7")
-		)
-		(pin "A9"
-			(uuid "3039cd62-84d3-4d97-ad3b-cfa8cd647889")
-		)
-		(pin "B5"
-			(uuid "bf5c7e88-ff30-469b-995d-6f9d5b6abd28")
-		)
-		(pin "A12"
-			(uuid "7f71639e-43a8-4ed3-9626-100cfaeb9ea5")
-		)
-		(pin "A7"
-			(uuid "5dafb6f4-60b4-4a03-bb43-8644441a224d")
-		)
-		(pin "B8"
-			(uuid "4b864f39-7ecb-49ff-8241-f009aaf7e76b")
-		)
-		(pin "A6"
-			(uuid "82cdc31d-3544-40b0-8d38-9d7387a3ef4d")
-		)
-		(pin "A1"
-			(uuid "027ee0b7-ffc3-4d7b-82c7-b9f3803dff5b")
-		)
-		(pin "SH"
-			(uuid "a841e702-411d-4a4f-9ef5-e28a5efa0d08")
-		)
-		(pin "B12"
-			(uuid "b48647cf-c94d-49c2-baf0-cb9ceb5c6d9b")
-		)
-		(instances
-			(project "Squidly_Cam_Mod"
-				(path "/b2bc145f-f42b-442c-a3c2-5d35b91807d4/6543198e-0898-4789-9443-e78b96a1cc1d"
-					(reference "J1")
 					(unit 1)
 				)
 			)
@@ -3907,8 +4042,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 99.06 76.2 90)
+		(lib_id "Connector:USB_C_Receptacle")
+		(at 74.93 96.52 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3916,10 +4051,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "dae4fd61-9fe9-4d9c-b8b1-e4a75588eeb3")
-		(property "Reference" "R1"
-			(at 99.06 69.85 90)
+		(uuid "d676403f-abe2-4e54-ad63-bfc94406fdc4")
+		(property "Reference" "J1"
+			(at 74.93 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3928,8 +4062,8 @@
 				)
 			)
 		)
-		(property "Value" "5.1k"
-			(at 99.06 72.39 90)
+		(property "Value" "USB_C_Receptacle_USB3.2_24P"
+			(at 74.93 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3938,8 +4072,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 99.06 77.978 90)
+		(property "Footprint" "Connector_USB:USB_C_Receptacle_Amphenol_12401610E4-2A"
+			(at 74.93 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3949,8 +4083,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 99.06 76.2 0)
+		(property "Datasheet" "Datasheets/USB_Connector/J1_Amphenol_12401610E4-2A_USB-C_24pin_C5119948.pdf"
+			(at 74.93 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3960,8 +4094,8 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
-			(at 99.06 76.2 0)
+		(property "Description" "USB Type-C receptacle, 24-pin, USB 3.2, SMD contacts, through-hole shell"
+			(at 74.93 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3971,8 +4105,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C23186"
-			(at 99.06 72.39 0)
+		(property "LCSC" "C5119948"
+			(at 74.93 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3982,16 +4116,96 @@
 				)
 			)
 		)
-		(pin "1"
-			(uuid "b9744690-525c-4255-a3af-591928f2c8e8")
+		(property "MPN" "12401610E4#2A"
+			(at 74.93 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
-		(pin "2"
-			(uuid "b4f0891b-668c-4483-9fd0-673059f7a2c0")
+		(pin "A1"
+			(uuid "35ad09e8-a9ef-4015-aab5-8d2e417ead1c")
+		)
+		(pin "A2"
+			(uuid "4eccde91-f186-43b7-9450-8857e82ab72f")
+		)
+		(pin "A3"
+			(uuid "1e123fc0-7859-4fde-b025-70d127ee249d")
+		)
+		(pin "A4"
+			(uuid "94ba228a-60bd-49ee-af02-49cf7315ff54")
+		)
+		(pin "A5"
+			(uuid "99e5bc95-c0d7-4462-b4c7-f3226d7486fd")
+		)
+		(pin "A6"
+			(uuid "9a9461d2-e0c6-4e0f-816a-6d40ccb752d8")
+		)
+		(pin "A7"
+			(uuid "ca34295f-4009-4633-b96b-6b68728854b2")
+		)
+		(pin "A8"
+			(uuid "e2dec003-09d0-46ea-9371-52e869c5e452")
+		)
+		(pin "A9"
+			(uuid "74edd8b2-77aa-4090-94ab-950f57129aee")
+		)
+		(pin "A10"
+			(uuid "5e0195ea-638d-4e06-9867-c98b77f54352")
+		)
+		(pin "A11"
+			(uuid "e3d1559d-014c-48af-8959-44e33227c3dd")
+		)
+		(pin "A12"
+			(uuid "31195c99-72b4-498a-bf3e-08f16f273225")
+		)
+		(pin "B1"
+			(uuid "3d535490-3261-4719-84c4-42f293af0274")
+		)
+		(pin "B2"
+			(uuid "48d43ef9-3ca2-4ac4-bfde-7b48166dd4d8")
+		)
+		(pin "B3"
+			(uuid "36a98a47-de97-44f3-bf4c-bcd1f63b735b")
+		)
+		(pin "B4"
+			(uuid "c0089a51-8a77-477c-b9ff-190284292c5a")
+		)
+		(pin "B5"
+			(uuid "43e0774b-f63f-453a-abb2-3eb3d72d8b13")
+		)
+		(pin "B6"
+			(uuid "7901fcb1-17dc-4766-bded-2a85714dc36b")
+		)
+		(pin "B7"
+			(uuid "0dc3e048-41b2-4de1-aaa8-9c303d0eb7be")
+		)
+		(pin "B8"
+			(uuid "baea7d4f-7233-4dee-b6e9-7498b92f8388")
+		)
+		(pin "B9"
+			(uuid "0099c982-af95-4c80-87f4-5969c0874713")
+		)
+		(pin "B10"
+			(uuid "f1bf551c-aa42-4ebb-b09b-c1c4793c0d11")
+		)
+		(pin "B11"
+			(uuid "d489487a-8332-4da2-b953-115d48503a2e")
+		)
+		(pin "B12"
+			(uuid "98eb5056-3adf-4e3b-a3a4-909fe8a86ca6")
+		)
+		(pin "SH"
+			(uuid "dcc9ce4f-ef64-42a5-b722-aff6ddb5eb26")
 		)
 		(instances
 			(project "Squidly_Cam_Mod"
 				(path "/b2bc145f-f42b-442c-a3c2-5d35b91807d4/6543198e-0898-4789-9443-e78b96a1cc1d"
-					(reference "R1")
+					(reference "J1")
 					(unit 1)
 				)
 			)
