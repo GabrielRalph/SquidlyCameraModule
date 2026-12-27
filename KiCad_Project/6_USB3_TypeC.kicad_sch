@@ -2406,18 +2406,6 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "P and N of TX1 and RX1 are swapped on purpose at U12 and U10, so the traces need not cross.\nUSB 3 allows this (SLLA414 p4, AN70707 p21, HD3SS3220 datasheet p30). Never swap USB_D_P/USB_D_N."
-		(exclude_from_sim no)
-		(at 101.6 165.1 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(italic yes)
-			)
-			(justify left)
-		)
-		(uuid "7b899cc2-08dc-4ba3-9bad-2e05a88da5a4")
-	)
 	(text "U10: USB-C controller and SuperSpeed switch. It finds out which way up the cable is plugged in\nand connects the CX3's USB 3 pairs to the matching side of the socket.\nR29 (PORT low) = device only. ADDR low = I2C address 0x47. R1 senses VBUS. R2 pulls DIR up.\nU10 has the 5.1k CC pull-downs inside, so the old R1/R2 are no longer needed."
 		(exclude_from_sim no)
 		(at 101.6 152.4 0)
@@ -2456,6 +2444,18 @@
 			(justify left top)
 		)
 		(uuid "62a4a32e-7e5f-4ae2-bdba-ca01feebf476")
+	)
+	(text "P and N of TX1 and RX1 are swapped on purpose at U12 and U10, so the traces need not cross.\nUSB 3 allows this (SLLA414 p4, AN70707 p21, HD3SS3220 datasheet p30). Never swap USB_D_P/USB_D_N."
+		(exclude_from_sim no)
+		(at 101.6 165.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(italic yes)
+			)
+			(justify left)
+		)
+		(uuid "7b899cc2-08dc-4ba3-9bad-2e05a88da5a4")
 	)
 	(text "U11: turns 5 V into 3.3 V for the USB-C switch U10 (it needs about 1 mA).\nR30 + C68 delay the 3.3 V by at least 5 ms, because U10 wants its 5 V supply first."
 		(exclude_from_sim no)

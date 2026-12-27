@@ -486,7 +486,9 @@
 			(embedded_fonts no)
 		)
 		(symbol "Squidly:LensHolder_M12_20mm"
-			(pin_names (offset 0))
+			(pin_names
+				(offset 0)
+			)
 			(exclude_from_sim yes)
 			(in_bom yes)
 			(on_board yes)
@@ -579,12 +581,74 @@
 				)
 			)
 			(symbol "LensHolder_M12_20mm_0_1"
-				(rectangle (start -5.08 5.08) (end 5.08 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))
-				(circle (center 0 0) (radius 3.81) (stroke (width 0.254) (type default)) (fill (type none)))
-				(circle (center -6.35 0) (radius 0.635) (stroke (width 0.254) (type default)) (fill (type none)))
-				(circle (center 6.35 0) (radius 0.635) (stroke (width 0.254) (type default)) (fill (type none)))
-				(polyline (pts (xy -5.08 1.27) (xy -7.62 1.27) (xy -7.62 -1.27) (xy -5.08 -1.27)) (stroke (width 0.254) (type default)) (fill (type none)))
-				(polyline (pts (xy 5.08 1.27) (xy 7.62 1.27) (xy 7.62 -1.27) (xy 5.08 -1.27)) (stroke (width 0.254) (type default)) (fill (type none)))
+				(circle
+					(center -6.35 0)
+					(radius 0.635)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -5.08 5.08)
+					(end 5.08 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 1.27) (xy -7.62 1.27) (xy -7.62 -1.27) (xy -5.08 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 1.27) (xy 7.62 1.27) (xy 7.62 -1.27) (xy 5.08 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 6.35 0)
+					(radius 0.635)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
 			)
 			(embedded_fonts no)
 		)
@@ -2447,6 +2511,18 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "H3: lens holder over the sensor. Fitted by hand with M2 screws,\nholes 20 mm apart, lens axis on the sensor centre."
+		(exclude_from_sim no)
+		(at 73.66 152.4 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(italic yes)
+			)
+			(justify left)
+		)
+		(uuid "acfa0ba0-21b8-482c-8a4b-1a937a3cbb50")
+	)
 	(text "Y1: 24 MHz clock that sets the sensor's timing.\nR10 softens the clock edges."
 		(exclude_from_sim no)
 		(at 195 20 0)
@@ -3803,113 +3879,6 @@
 				(justify left)
 			)
 		)
-	)
-	(symbol
-		(lib_id "Squidly:LensHolder_M12_20mm")
-		(at 60.96 152.4 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim yes)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "c5a0b9a2-6f0e-4d53-9d1e-2b7f4f1c9281")
-		(property "Reference" "H3"
-			(at 60.96 144.78 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "LensHolder_M12_20mm"
-			(at 60.96 160.02 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Squidly:LensHolder_M12_20mm_MH20161507"
-			(at 60.96 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "${KIPRJMOD}/../Datasheets/Sensor/Lens_holder_Arducam_M12_18mm_20mm_options.pdf"
-			(at 60.96 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "M12 (S-mount) lens holder, 20 mm hole spacing, 16x16x7 mm, fitted by hand with M2 screws"
-			(at 60.96 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "MH20161507"
-			(at 60.96 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Arducam"
-			(at 60.96 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "Squidly_Cam_Mod"
-				(path "/b2bc145f-f42b-442c-a3c2-5d35b91807d4/aa42d89d-76f4-4244-a236-9d4063ec3406"
-					(reference "H3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(text "H3: lens holder over the sensor. Fitted by hand with M2 screws,\nholes 20 mm apart, lens axis on the sensor centre."
-		(exclude_from_sim no)
-		(at 73.66 152.4 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(italic yes)
-			)
-			(justify left)
-		)
-		(uuid "acfa0ba0-21b8-482c-8a4b-1a937a3cbb50")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -7230,6 +7199,101 @@
 			(project "Squidly_Cam_Mod"
 				(path "/b2bc145f-f42b-442c-a3c2-5d35b91807d4/aa42d89d-76f4-4244-a236-9d4063ec3406"
 					(reference "C19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Squidly:LensHolder_M12_20mm")
+		(at 60.96 152.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "c5a0b9a2-6f0e-4d53-9d1e-2b7f4f1c9281")
+		(property "Reference" "H3"
+			(at 60.96 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LensHolder_M12_20mm"
+			(at 60.96 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Squidly:LensHolder_M12_20mm_MH20161507"
+			(at 60.96 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "${KIPRJMOD}/../Datasheets/Sensor/Lens_holder_Arducam_M12_18mm_20mm_options.pdf"
+			(at 60.96 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "M12 (S-mount) lens holder, 20 mm hole spacing, 16x16x7 mm, fitted by hand with M2 screws"
+			(at 60.96 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MH20161507"
+			(at 60.96 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Arducam"
+			(at 60.96 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Squidly_Cam_Mod"
+				(path "/b2bc145f-f42b-442c-a3c2-5d35b91807d4/aa42d89d-76f4-4244-a236-9d4063ec3406"
+					(reference "H3")
 					(unit 1)
 				)
 			)
