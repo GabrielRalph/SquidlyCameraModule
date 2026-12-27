@@ -203,7 +203,7 @@ If all three capacitors were 20 % low, the 1 ms loss would be about 11 %. Two ca
 | F.Cu | Parts and fast signals |
 | In1.Cu | Solid ground |
 | In2.Cu | Slow signals and power |
-| In3.Cu | Slow signals and power (run at 90° to In2 where they cross) |
+| In3.Cu | Power: +5V area, with VBUS and +3V3 inside it (see section 12) |
 | In4.Cu | Solid ground |
 | B.Cu | Parts and fast signals |
 
@@ -213,16 +213,93 @@ If all three capacitors were 20 % low, the 1 ms loss would be about 11 %. Two ca
 
 | Setting | Before | Now | Calculated |
 |---|---|---|---|
-| USB pairs, width / gap | 0.247 / 0.15 mm | 0.175 / 0.325 mm | 90 Ω |
+| USB pairs, width / gap | 0.247 / 0.15 mm | 0.16 / 0.2 mm (first set to 0.175 / 0.325) | about 90 Ω |
 | MIPI pairs, width / gap | 0.183 / 0.15 mm | 0.125 / 0.2 mm | 99 Ω |
-| USB vias, pad / hole | 0.45 / 0.2 mm | 0.3 / 0.2 mm | |
+| USB vias, pad / hole | 0.45 / 0.2 mm | 0.35 / 0.2 mm (first set to 0.3) | |
 | Smallest via pad allowed | 0.35 mm | 0.3 mm | |
 | Smallest copper ring allowed | 0.1 mm | 0.05 mm | |
 
-- The USB gap keeps traces at 0.5 mm pitch, the same as the J1 and U12 pads.
 - The other stackup considered, JLC06161H-7628, puts ground 0.21 mm away. A 0.2 / 0.3 mm pair would then be 112 Ω.
-- The 0.2 mm USB traces already drawn (0.3 mm gap) calculate to 84 Ω, 7 % low. They were left as drawn.
 - Impedances come from a 2D field calculation using JLCPCB's published material values. Confirm them in JLCPCB's calculator before ordering.
 - JLCPCB's minimum via pad is hole + 0.1 mm, and it prefers hole + 0.15 mm ([capabilities](https://jlcpcb.com/capabilities/pcb-capabilities)), so 0.35 mm is safer than 0.3 mm.
 
 **Checks:** no part, trace or via moved. No new rule violations, 0 mismatches between schematic and PCB, and the eight via-size errors are gone.
+
+## 12. Ground vias, power areas and length matching
+
+**Ground:** 112 ground vias added (0.2 mm holes). Most sit in the ground pads of parts, which needs the filled and capped option. Others sit beside the RX1, TX2 and SSRX layer changes, inside U12, U13 and U14, and along the board edges near the USB section. The sensor's (U6) own ground pads are not done yet.
+
+**Power areas, both on In3.Cu:**
+
+| Area | Covers | Vias |
+|---|---|---|
+| VBUS | J1, F1 input, U1, C6, R1 | 14 |
+| +5V | The rest of the board, feeding U11, U7 and the LED resistors R19 and R28 | 24 |
+
+**Ground cut-outs on In1.Cu** under C54/C58 and C62/C64, as TI recommends (HD3 p37).
+
+**P/N lengths, from KiCad's own length check:**
+
+| Pair | Before | After |
+|---|---|---|
+| RX1 | 1.193 mm | 0 |
+| TX1, socket side / U10 side | 0.604 / 0.028 mm | 0 / 0 |
+| RX2 | 0.686 mm | 0 |
+| TX2, socket side / U10 side | 0.576 / 0 mm | 0 / 0 |
+| SSRX | 0.671 mm | 0 |
+| SSTX | 0 | 0 |
+| USB 2 (D+/D-), J1 lower row to U7 | 0.792 mm | 0 |
+
+KiCad shows USB_D_P about 2.7 mm longer than USB_D_N. That is the short link joining the two D+ pins of J1 and its vias, not the main path.
+
+**Checks:** no part moved, 0 mismatches between schematic and PCB, no new rule violations.
+
+## 13. Parts placed around the CX3 (U7)
+
+41 parts placed, no traces drawn. All stay on the front, so the board can still be assembled from one side. Distances are pad to pin, in a straight line.
+
+| Priority | Parts | Rule (AN70707) | Result |
+|---|---|---|---|
+| 1. Small caps, one per power pin | C30, C32-C44, C47, C49, C51 | As close to the pin as possible (p7, Table 3) | 1.8-3.7 mm, except C39 (CVDDQ) at 4.9 mm |
+| 2. Reset cap | C29 | As close as possible to the reset pin (p22) | 5.2 mm, the pin is in the middle of the chip |
+| 3. Larger caps | C31, C45, C46, C48, C50 | Near their pin group (Table 3) | 3.4-7.6 mm (C45 beside the right-hand 1.2 V pins) |
+| 4. Clocks | Y2, Y3, with R11, R12, C27, C28 | Crystal within 20 mm, away from fast signals (p22) | R11 7.6 mm, R12 4.7 mm from their pins |
+| 5. Ferrites | FB1-FB4 | One per filtered supply | Beside the caps they feed |
+| 6. Flash | U8, C52, R17, R18 | Close | 11-19 mm from the SPI pins |
+| 7. Setup resistors | R13-R16 | None | Where space was left |
+
+- Infineon's example (Figure 2) puts the small caps on the back, directly under the chip. That is closer, but needs assembly on both sides.
+- A 2.8 mm wide strip is left clear to the right of U7 for the MIPI traces to the sensor.
+- Four loose ground stitching vias at (-33, ±8) and (-27.5, ±8) were removed because parts now sit there.
+
+**Checks:** no overlapping parts, no new copper errors, 0 mismatches between schematic and PCB.
+
+## 14. Power areas
+
+Coordinates are in mm with the lens at 0,0.
+
+**Fixed after the USB, HD3 and CX3 groups moved right:**
+
+- The VBUS area on In3.Cu reaches the fuse F1 again.
+- The two ground cut-outs on In1.Cu had stayed behind. They are back under C54/C58 and C62/C64.
+- A leftover 0.03 mm GND trace on In3.Cu at (-43.6, 3.3) was removed.
+- The mounting hole at (65, 0) had no name. It is now H2, with the same settings as H1.
+
+**Areas:**
+
+| Supply | Layer | Covers | New vias |
+|---|---|---|---|
+| +5V | In3.Cu (already there) | Whole board, now also U2, U3, U4, C30, C31 | 19 |
+| +1V8 | In2.Cu | U3 output to U5, U8, U9, the clocks, the CX3 and the sensor | 56 |
+| +1V2 | B.Cu | U2 output to the CX3 and FB2-FB4 | 28 |
+| +2V8 | In3.Cu | U4 output to the sensor | 12 |
+| +1V2_SNS | B.Cu | U5 output to the sensor | 17 |
+| GND | In1.Cu, In4.Cu (already there) | Pads of the newly placed parts and the sensor | 86 |
+
+**Why these layers:** the CX3 needs 1.2 V and 1.8 V on interleaved pins, and so does the sensor with its three supplies, so each supply needs its own layer there. In1.Cu and In4.Cu stay solid ground, so the USB traces keep their reference. The 1.8 V area stops short of the USB 2 and I2C traces on In2.Cu, and the 1.2 V area stops short of the SSRX pair on B.Cu.
+
+Vias are inside the pads (0.2 mm hole; 0.3 mm pad at the sensor, 0.35 or 0.45 mm elsewhere). C46 and C47 have their ground via beside the pad, because one inside would hit I2C or USB 2 traces on In2.Cu.
+
+**Not connected yet:** the filtered supplies after FB1-FB4 (AVDD, CVDDQ, U3TXVDDQ, U3RXVDDQ) and all signals not routed so far.
+
+**Checks:** no part moved, USB lengths unchanged, every power and ground net fully connected, no new copper errors, 0 mismatches between schematic and PCB.
