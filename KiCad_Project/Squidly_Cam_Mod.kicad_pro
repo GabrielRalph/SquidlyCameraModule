@@ -653,7 +653,7 @@
       "netlist": "",
       "plot": "",
       "specctra_dsn": "",
-      "step": "",
+      "step": "Squidly_Cam_Mod.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
