@@ -30,7 +30,7 @@ OV9281 image sensor → MIPI CSI-2 → CYUSB3065 (CX3) → USB-C, with IR LED il
 | U9 | SN74LVC1G08, AND gate | `IR_LEDs` |
 | U10 | HD3SS3220, USB-C controller and mux | `USB_Connector` |
 | U12, U13, U14 | TPD4E05U06, ESD protection | `USB_Connector` |
-| J1 | Amphenol 12401610E4#2A, 24-pin USB-C | `USB_Connector` |
+| J1 | JAE DX07S024JJ2R1300, 24-pin USB-C | `USB_Connector` |
 | F1 | 1206 PTC fuse | `USB_Connector` |
 | D1, D2 | SFH 4171S, 850 nm IR LED | `IR_LEDs` |
 | Q1, Q2 | AO3416, MOSFET | `IR_LEDs` |

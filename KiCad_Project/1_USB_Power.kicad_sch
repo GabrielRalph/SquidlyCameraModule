@@ -5,7 +5,7 @@
 	(uuid "17d0550a-3e60-46be-a5f6-d6f0c6239c5b")
 	(paper "A4")
 	(lib_symbols
-		(symbol "Connector:USB_C_Receptacle"
+		(symbol "Squidly:USB_C_Receptacle_JAE_DX07S024JJ2"
 			(pin_names
 				(offset 1.016)
 			)
@@ -25,7 +25,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "USB_C_Receptacle"
+			(property "Value" "USB_C_Receptacle_JAE_DX07S024JJ2"
 				(at 10.16 29.21 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -36,7 +36,7 @@
 					(justify right)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "Squidly:USB_C_Receptacle_JAE_DX07S024JJ2"
 				(at 3.81 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -47,7 +47,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.usb.org/sites/default/files/documents/usb_type-c.zip"
+			(property "Datasheet" "${KIPRJMOD}/../Datasheets/USB_Connector/J1_JAE_DX07S024JJ2_USB-C_24pin_C2977282.pdf"
 				(at 3.81 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -58,7 +58,7 @@
 					)
 				)
 			)
-			(property "Description" "USB Full-Featured Type-C Receptacle connector"
+			(property "Description" "USB Type-C receptacle, 24-pin, USB 3.2 Gen 2, top mount, SMD contacts, through-hole shell legs"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -69,7 +69,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "usb universal serial bus type-C full-featured"
+			(property "LCSC" "C2977282"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -80,7 +80,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "USB*C*Receptacle*"
+			(property "MPN" "DX07S024JJ2R1300"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -91,7 +91,40 @@
 					)
 				)
 			)
-			(symbol "USB_C_Receptacle_0_0"
+			(property "Manufacturer" "JAE Electronics"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "usb universal serial bus type-C full-featured JAE DX07"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "USB*C*Receptacle*JAE*DX07S024JJ2*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "USB_C_Receptacle_JAE_DX07S024JJ2_0_0"
 				(rectangle
 					(start -0.254 -35.56)
 					(end 0.254 -34.544)
@@ -291,7 +324,7 @@
 					)
 				)
 			)
-			(symbol "USB_C_Receptacle_0_1"
+			(symbol "USB_C_Receptacle_JAE_DX07S024JJ2_0_1"
 				(rectangle
 					(start -10.16 27.94)
 					(end 10.16 -35.56)
@@ -411,7 +444,7 @@
 					)
 				)
 			)
-			(symbol "USB_C_Receptacle_1_1"
+			(symbol "USB_C_Receptacle_JAE_DX07S024JJ2_1_1"
 				(circle
 					(center -2.54 1.143)
 					(radius 0.635)
@@ -4042,7 +4075,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:USB_C_Receptacle")
+		(lib_id "Squidly:USB_C_Receptacle_JAE_DX07S024JJ2")
 		(at 74.93 96.52 0)
 		(unit 1)
 		(body_style 1)
@@ -4072,7 +4105,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_USB:USB_C_Receptacle_Amphenol_12401610E4-2A"
+		(property "Footprint" "Squidly:USB_C_Receptacle_JAE_DX07S024JJ2"
 			(at 74.93 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -4083,7 +4116,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "Datasheets/USB_Connector/J1_Amphenol_12401610E4-2A_USB-C_24pin_C5119948.pdf"
+		(property "Datasheet" "Datasheets/USB_Connector/J1_JAE_DX07S024JJ2_USB-C_24pin_C2977282.pdf"
 			(at 74.93 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -4105,7 +4138,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C5119948"
+		(property "LCSC" "C2977282"
 			(at 74.93 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -4116,7 +4149,7 @@
 				)
 			)
 		)
-		(property "MPN" "12401610E4#2A"
+		(property "MPN" "DX07S024JJ2R1300"
 			(at 74.93 96.52 0)
 			(hide yes)
 			(show_name no)

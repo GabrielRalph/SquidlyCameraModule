@@ -303,3 +303,21 @@ Vias are inside the pads (0.2 mm hole; 0.3 mm pad at the sensor, 0.35 or 0.45 mm
 **Not connected yet:** the filtered supplies after FB1-FB4 (AVDD, CVDDQ, U3TXVDDQ, U3RXVDDQ) and all signals not routed so far.
 
 **Checks:** no part moved, USB lengths unchanged, every power and ground net fully connected, no new copper errors, 0 mismatches between schematic and PCB.
+
+## 15. USB socket changed (29 Dec 2026)
+
+| Ref | Was | Now |
+|---|---|---|
+| J1 | Amphenol 12401610E4#2A (C5119948) | JAE DX07S024JJ2R1300 (C2977282) |
+
+This replaces the J1 entries in the earlier sections.
+
+**Why:** the JAE shell is 4.7 mm deep instead of 6.2 mm, so the socket can sit behind the enclosure wall instead of sticking out through it. Wall to aim for: 1.4 mm, with a 0.1 mm gap.
+
+**Position:** the middle of the metal shell is at x = -55.125 (lens at 0,0). The old socket was centred on x = -55.0. The 0.125 mm shift keeps every contact at the same x as before, because JAE offsets the two contact rows differently from Amphenol. The enclosure hole must be centred on x = -55.125.
+
+**Source:** footprint and symbol from the JAE drawing `Datasheets/USB_Connector/J1_JAE_DX07S024JJ2_USB-C_24pin_C2977282.pdf`, p3. The 3D model is from the EasyEDA library.
+
+**Still to do:** the traces at J1 were left as they were for the old socket. They must be rerouted to the new pads before the board can be made.
+
+**Checks:** only J1 changed, every J1 pin is on the same net as before, 0 mismatches between schematic and PCB.
