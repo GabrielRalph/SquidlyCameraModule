@@ -180,10 +180,10 @@
 		(layers "*.Cu" "*.Mask")
 		(uuid "abe9da6f-dfb9-41d1-9e18-8fc8d58c0f59")
 	)
-	(pad "" np_thru_hole oval
+	(pad "" np_thru_hole circle
 		(at 3.6 -0.065)
-		(size 0.85 0.5)
-		(drill oval 0.85 0.5)
+		(size 0.85 0.85)
+		(drill 0.85)
 		(layers "*.Cu" "*.Mask")
 		(uuid "97b07f31-a76c-4abb-917f-7027df06bd1c")
 	)

@@ -1,0 +1,2265 @@
+[
+ {
+  "partNo": "TS-2721O-A00",
+  "ttl": 21.15,
+  "efl": 2.9,
+  "fNo": 2.2,
+  "mbfl": 5.3,
+  "maxImageCircle": 6.9,
+  "mount": "M12*0.5",
+  "construction": "2G3P+Plastic",
+  "dimensions": "φ14*15.85",
+  "operatingTemp": {
+   "min": -20,
+   "max": 75
+  },
+  "storageTemp": {
+   "min": -25,
+   "max": 80
+  },
+  "sensors": [
+   {
+    "size": "1/3''",
+    "fovD": 132,
+    "fovH": 116,
+    "fovV": 60,
+    "tvDistortion": "<-22%"
+   },
+   {
+    "size": "1/2.7''",
+    "fovD": 148,
+    "fovH": 122,
+    "fovV": 64,
+    "tvDistortion": "<-30%"
+   }
+  ]
+ },
+ {
+  "partNo": "TS-2723N-B00",
+  "ttl": 22.2,
+  "efl": 3.2,
+  "fNo": 1.6,
+  "mbfl": 5.35,
+  "maxImageCircle": 7,
+  "mount": "M12*0.5",
+  "construction": "4E+Plastic",
+  "dimensions": "φ14*16.85",
+  "operatingTemp": {
+   "min": -20,
+   "max": 75
+  },
+  "storageTemp": {
+   "min": -25,
+   "max": 80
+  },
+  "sensors": [
+   {
+    "size": "1/3''",
+    "fovD": 120,
+    "fovH": 103,
+    "fovV": 55,
+    "tvDistortion": "<-16%"
+   },
+   {
+    "size": "1/2.7''",
+    "fovD": 134,
+    "fovH": 112,
+    "fovV": 59,
+    "tvDistortion": "<-19%"
+   }
+  ]
+ },
+ {
+  "partNo": "TS-2316Q-A00",
+  "ttl": 15.89,
+  "efl": 2.95,
+  "fNo": 2,
+  "mbfl": 2.88,
+  "maxImageCircle": 8.2,
+  "mount": "M12*0.5",
+  "construction": "4G3P+Metal",
+  "dimensions": "φ14*13.01",
+  "operatingTemp": {
+   "min": -20,
+   "max": 75
+  },
+  "storageTemp": {
+   "min": -25,
+   "max": 80
+  },
+  "sensors": [
+   {
+    "size": "1/2.5''",
+    "fovD": 143,
+    "fovH": 125,
+    "fovV": 69,
+    "tvDistortion": "<-33%"
+   },
+   {
+    "size": "1/2.3''",
+    "fovD": 168,
+    "fovH": 126,
+    "fovV": 92,
+    "tvDistortion": "<-40%"
+   }
+  ]
+ },
+ {
+  "partNo": "TS-2323O-A17",
+  "ttl": 23,
+  "efl": 3.2,
+  "fNo": 1.8,
+  "mbfl": 5.91,
+  "maxImageCircle": 8.2,
+  "mount": "M12*0.5",
+  "construction": "All Glass +Metal",
+  "dimensions": "φ17*17.09",
+  "operatingTemp": {
+   "min": -40,
+   "max": 85
+  },
+  "storageTemp": {
+   "min": -40,
+   "max": 90
+  },
+  "sensors": [
+   {
+    "size": "1/2.5''",
+    "fovD": 136,
+    "fovH": 116,
+    "fovV": 65,
+    "tvDistortion": "<-25%"
+   },
+   {
+    "size": "1/2.3''",
+    "fovD": 152,
+    "fovH": 117,
+    "fovV": 86,
+    "tvDistortion": "<-35%"
+   }
+  ]
+ },
+ {
+  "partNo": "TS-2316M-A00",
+  "ttl": 15.91,
+  "efl": 3.65,
+  "fNo": 2,
+  "mbfl": 3.68,
+  "maxImageCircle": 8.2,
+  "mount": "M12*0.5",
+  "construction": "All Glass +Metal",
+  "dimensions": "φ14*12.23",
+  "operatingTemp": {
+   "min": -40,
+   "max": 85
+  },
+  "storageTemp": {
+   "min": -40,
+   "max": 90
+  },
+  "sensors": [
+   {
+    "size": "1/2.5''",
+    "fovD": 132,
+    "fovH": 110,
+    "fovV": 58,
+    "tvDistortion": "<-28%"
+   },
+   {
+    "size": "1/2.3''",
+    "fovD": 148,
+    "fovH": 112,
+    "fovV": 76,
+    "tvDistortion": "<-35%"
+   }
+  ]
+ },
+ {
+  "partNo": "TS-1823N-A00",
+  "ttl": 23,
+  "efl": 4,
+  "fNo": 2.8,
+  "mbfl": 5.93,
+  "maxImageCircle": 10.2,
+  "mount": "M12*0.5",
+  "construction": "All Glass +Metal",
+  "dimensions": "φ14*17.07",
+  "operatingTemp": {
+   "min": -40,
+   "max": 85
+  },
+  "storageTemp": {
+   "min": -40,
+   "max": 90
+  },
+  "sensors": [
+   {
+    "size": "1/2.3''",
+    "fovD": 118,
+    "fovH": 93,
+    "fovV": 69,
+    "tvDistortion": "<-20%"
+   },
+   {
+    "size": "1/1.8''",
+    "fovD": 135,
+    "fovH": 110,
+    "fovV": 73,
+    "tvDistortion": "<-25%"
+   }
+  ]
+ },
+ {
+  "partNo": "TS-1825I-A20",
+  "ttl": 25.3,
+  "efl": 4.2,
+  "fNo": 2.8,
+  "mbfl": 2.21,
+  "maxImageCircle": 9.6,
+  "mount": "M12*0.5",
+  "construction": "All Glass +Metal",
+  "dimensions": "φ20*23.09",
+  "operatingTemp": {
+   "min": -20,
+   "max": 80
+  },
+  "storageTemp": {
+   "min": -40,
+   "max": 90
+  },
+  "sensors": [
+   {
+    "size": "1/2.3''",
+    "fovD": 78,
+    "fovH": 68,
+    "fovV": 55,
+    "tvDistortion": "<-0.3%"
+   },
+   {
+    "size": "1/1.8''",
+    "fovD": 93,
+    "fovH": 81,
+    "fovV": 65,
+    "tvDistortion": "<-0.5%"
+   }
+  ]
+ },
+ {
+  "partNo": "TS-2322H-A00",
+  "ttl": 22,
+  "efl": 4.28,
+  "fNo": 2.2,
+  "mbfl": 2.55,
+  "maxImageCircle": 8.3,
+  "mount": "M12*0.5",
+  "construction": "4G2P+Metal",
+  "dimensions": "φ14*19.45",
+  "operatingTemp": {
+   "min": -20,
+   "max": 75
+  },
+  "storageTemp": {
+   "min": -25,
+   "max": 80
+  },
+  "sensors": [
+   {
+    "size": "1/2.5''",
+    "fovD": 78,
+    "fovH": 66,
+    "fovV": 36,
+    "tvDistortion": "<-1%"
+   },
+   {
+    "size": "1/2.3''",
+    "fovD": 82,
+    "fovH": 69,
+    "fovV": 55,
+    "tvDistortion": "<-1.5%"
+   }
+  ]
+ },
+ {
+  "partNo": "TS-1817I-A00",
+  "ttl": 16.73,
+  "efl": 5.6,
+  "fNo": 2.4,
+  "mbfl": 5.06,
+  "maxImageCircle": 9.7,
+  "mount": "M12*0.5",
+  "construction": "All Glass +Metal",
+  "dimensions": "φ14*11.67",
+  "operatingTemp": {
+   "min": -40,
+   "max": 85
+  },
+  "storageTemp": {
+   "min": -40,
+   "max": 90
+  },
+  "sensors": [
+   {
+    "size": "1/2.3''",
+    "fovD": 82,
+    "fovH": 62,
+    "fovV": 44,
+    "tvDistortion": "<-10%"
+   },
+   {
+    "size": "1/1.8''",
+    "fovD": 93,
+    "fovH": 78,
+    "fovV": 50,
+    "tvDistortion": "<-12%"
+   }
+  ]
+ },
+ {
+  "partNo": "TS-2721F-A00",
+  "ttl": 21.43,
+  "efl": 6.5,
+  "fNo": 2,
+  "mbfl": 6.55,
+  "maxImageCircle": 8.8,
+  "mount": "M12*0.5",
+  "construction": "All Glass +Metal",
+  "dimensions": "φ14*15.45",
+  "operatingTemp": {
+   "min": -40,
+   "max": 85
+  },
+  "storageTemp": {
+   "min": -40,
+   "max": 90
+  },
+  "sensors": [
+   {
+    "size": "1/2.5''",
+    "fovD": 62,
+    "fovH": 53,
+    "fovV": 31,
+    "tvDistortion": "<-10%"
+   },
+   {
+    "size": "1/2.3''",
+    "fovD": 64,
+    "fovH": 51,
+    "fovV": 40,
+    "tvDistortion": "<-12%"
+   }
+  ]
+ },
+ {
+  "partNo": "TS-2015E-A00",
+  "ttl": 15.02,
+  "efl": 10.5,
+  "fNo": 4,
+  "mbfl": 5.06,
+  "maxImageCircle": 9.6,
+  "mount": "M12*0.5",
+  "construction": "All Glass +Metal",
+  "dimensions": "φ14*17.05",
+  "operatingTemp": {
+   "min": -40,
+   "max": 85
+  },
+  "storageTemp": {
+   "min": -40,
+   "max": 90
+  },
+  "sensors": [
+   {
+    "size": "1/2.5''",
+    "fovD": 38,
+    "fovH": 33,
+    "fovV": 19,
+    "tvDistortion": "<-1%"
+   },
+   {
+    "size": "1/2''",
+    "fovD": 46,
+    "fovH": 40,
+    "fovV": 28,
+    "tvDistortion": "<-1.4%"
+   }
+  ]
+ },
+ {
+  "partNo": "TS-2716C-A00",
+  "ttl": 16,
+  "efl": 16,
+  "fNo": 4.8,
+  "mbfl": 2.89,
+  "maxImageCircle": 7.6,
+  "mount": "M12*0.5",
+  "construction": "All glass+Metal",
+  "dimensions": "φ14*13.11",
+  "operatingTemp": {
+   "min": -40,
+   "max": 85
+  },
+  "storageTemp": {
+   "min": -40,
+   "max": 90
+  },
+  "sensors": [
+   {
+    "size": "1/3''",
+    "fovD": 22,
+    "fovH": 20,
+    "fovV": 11,
+    "tvDistortion": "<-0.1%"
+   },
+   {
+    "size": "1/2.5''",
+    "fovD": 27,
+    "fovH": 23,
+    "fovV": 13,
+    "tvDistortion": "<-0.5%"
+   }
+  ]
+ },
+ {
+  "partNo": "TS-2019D-A00",
+  "ttl": 18.72,
+  "efl": 10,
+  "fNo": 6,
+  "mbfl": 6.3,
+  "maxImageCircle": 8.5,
+  "mount": "M12*0.5",
+  "construction": "6E",
+  "dimensions": "φ14*12.4",
+  "operatingTemp": {
+   "min": -20,
+   "max": 70
+  },
+  "storageTemp": {
+   "min": -40,
+   "max": 80
+  },
+  "sensors": [
+   {
+    "size": "1/2''",
+    "fovD": 42,
+    "fovH": 36,
+    "fovV": 25,
+    "tvDistortion": "<-0.8%"
+   },
+   {
+    "size": "1/2.5''",
+    "fovD": 34,
+    "fovH": 30,
+    "fovV": 18,
+    "tvDistortion": "<-0.6%"
+   }
+  ]
+ },
+ {
+  "partNo": "TS-2723C-A00",
+  "ttl": 22.5,
+  "efl": 12,
+  "fNo": 2,
+  "mbfl": 5.6,
+  "maxImageCircle": 7,
+  "mount": "M12*0.5",
+  "construction": "6E",
+  "dimensions": "φ14*16.9",
+  "operatingTemp": {
+   "min": -20,
+   "max": 70
+  },
+  "storageTemp": {
+   "min": -40,
+   "max": 80
+  },
+  "sensors": [
+   {
+    "size": "1/2.7''",
+    "fovD": 33,
+    "fovH": 29,
+    "fovV": 16,
+    "tvDistortion": "<-3.5%"
+   },
+   {
+    "size": "1/3''",
+    "fovD": 27,
+    "fovH": 23,
+    "fovV": 13,
+    "tvDistortion": "<-0.5%"
+   }
+  ]
+ },
+ {
+  "partNo": "TS-2015E-A00",
+  "ttl": 15.02,
+  "efl": 10.5,
+  "fNo": 4,
+  "mbfl": 5.06,
+  "maxImageCircle": 9.6,
+  "mount": "M12*0.5",
+  "construction": "All Glass +Metal",
+  "dimensions": "φ14*17.05",
+  "operatingTemp": {
+   "min": -40,
+   "max": 85
+  },
+  "storageTemp": {
+   "min": -40,
+   "max": 90
+  },
+  "sensors": [
+   {
+    "size": "1/2.5''",
+    "fovD": 38,
+    "fovH": 33,
+    "fovV": 19,
+    "tvDistortion": "<-1%"
+   },
+   {
+    "size": "1/2''",
+    "fovD": 46,
+    "fovH": 40,
+    "fovV": 28,
+    "tvDistortion": "<-1.4%"
+   }
+  ]
+ },
+ {
+  "partNo": "TS-2716C-A00",
+  "ttl": 16,
+  "efl": 16,
+  "fNo": 4.8,
+  "mbfl": 2.89,
+  "maxImageCircle": 7.6,
+  "mount": "M12*0.5",
+  "construction": "All glass+Metal",
+  "dimensions": "φ14*13.11",
+  "operatingTemp": {
+   "min": -40,
+   "max": 85
+  },
+  "storageTemp": {
+   "min": -40,
+   "max": 90
+  },
+  "sensors": [
+   {
+    "size": "1/3''",
+    "fovD": 22,
+    "fovH": 20,
+    "fovV": 11,
+    "tvDistortion": "<-0.1%"
+   },
+   {
+    "size": "1/2.5''",
+    "fovD": 27,
+    "fovH": 23,
+    "fovV": 13,
+    "tvDistortion": "<-0.5%"
+   }
+  ]
+ },
+ {
+  "partNo": "TS-1850G-A00",
+  "ttl": 50.4,
+  "efl": 8,
+  "fNo": 1,
+  "mbfl": 7.78,
+  "maxImageCircle": 8.9,
+  "mount": "M16*0.5",
+  "construction": "All Glass +Metal",
+  "dimensions": "φ22*42.62",
+  "operatingTemp": {
+   "min": -40,
+   "max": 85
+  },
+  "storageTemp": {
+   "min": -40,
+   "max": 90
+  },
+  "sensors": [
+   {
+    "size": "1/1.7''",
+    "fovD": 65,
+    "fovH": 55,
+    "fovV": 28,
+    "tvDistortion": "<-8.7%"
+   }
+  ]
+ },
+ {
+  "partNo": "TS-2723D-A00",
+  "ttl": 22.89,
+  "efl": 8,
+  "fNo": 2,
+  "mbfl": 7.12,
+  "maxImageCircle": 6.9,
+  "mount": "M12*0.5",
+  "construction": "All glass+Metal",
+  "dimensions": "φ14*15.77",
+  "operatingTemp": {
+   "min": -40,
+   "max": 85
+  },
+  "storageTemp": {
+   "min": -40,
+   "max": 90
+  },
+  "sensors": [
+   {
+    "size": "1/3''",
+    "fovD": 41,
+    "fovH": 38,
+    "fovV": 22,
+    "tvDistortion": "<-2.2%"
+   },
+   {
+    "size": "1/2.7''",
+    "fovD": 44,
+    "fovH": 40,
+    "fovV": 23,
+    "tvDistortion": "<-3%"
+   }
+  ]
+ },
+ {
+  "partNo": "TS-2019D-A00",
+  "ttl": 18.72,
+  "efl": 10,
+  "fNo": 6,
+  "mbfl": 6.3,
+  "maxImageCircle": 8.5,
+  "mount": "M12*0.5",
+  "construction": "6E",
+  "dimensions": "φ14*12.4",
+  "operatingTemp": {
+   "min": -20,
+   "max": 70
+  },
+  "storageTemp": {
+   "min": -40,
+   "max": 80
+  },
+  "sensors": [
+   {
+    "size": "1/2''",
+    "fovD": 42,
+    "fovH": 36,
+    "fovV": 25,
+    "tvDistortion": "<-0.8%"
+   },
+   {
+    "size": "1/2.5''",
+    "fovD": 34,
+    "fovH": 30,
+    "fovV": 18,
+    "tvDistortion": "<-0.6%"
+   }
+  ]
+ },
+ {
+  "partNo": "TS-1266L-A00",
+  "ttl": 65.1,
+  "efl": 7.4,
+  "fNo": 1,
+  "mbfl": 6.69,
+  "maxImageCircle": 12.8,
+  "mount": "M22/C",
+  "construction": "All Glass +Metal",
+  "dimensions": "φ30*58.41",
+  "operatingTemp": {
+   "min": -40,
+   "max": 85
+  },
+  "storageTemp": {
+   "min": -40,
+   "max": 90
+  },
+  "sensors": [
+   {
+    "size": "1/1.2''",
+    "fovD": 106,
+    "fovH": 91,
+    "fovV": 49,
+    "tvDistortion": "<-11.5%"
+   }
+  ]
+ },
+ {
+  "partNo": "TS-3020D-A00",
+  "ttl": 7.49,
+  "efl": 8,
+  "fNo": 2.6,
+  "mbfl": 1.74,
+  "maxImageCircle": 7,
+  "mount": "M12*0.5",
+  "construction": "All glass +Metal",
+  "dimensions": "φ14*14.1",
+  "operatingTemp": {
+   "min": -30,
+   "max": 75
+  },
+  "storageTemp": {
+   "min": -40,
+   "max": 80
+  },
+  "sensors": [
+   {
+    "size": "1/3''",
+    "fovD": 42,
+    "fovH": 38,
+    "fovV": 22,
+    "tvDistortion": "<-3%"
+   },
+   {
+    "size": "1/2.7''",
+    "fovD": 46,
+    "fovH": 41,
+    "fovV": 23,
+    "tvDistortion": "<-3.5%"
+   }
+  ]
+ },
+ {
+  "partNo": "TS-2015E-A00",
+  "ttl": 15.02,
+  "efl": 10.5,
+  "fNo": 4,
+  "mbfl": 5.06,
+  "maxImageCircle": 9.6,
+  "mount": "M12*0.5",
+  "construction": "All Glass +Metal",
+  "dimensions": "φ14*17.05",
+  "operatingTemp": {
+   "min": -40,
+   "max": 85
+  },
+  "storageTemp": {
+   "min": -40,
+   "max": 90
+  },
+  "sensors": [
+   {
+    "size": "1/2.5''",
+    "fovD": 38,
+    "fovH": 33,
+    "fovV": 19,
+    "tvDistortion": "<-1%"
+   },
+   {
+    "size": "1/2''",
+    "fovD": 46,
+    "fovH": 40,
+    "fovV": 28,
+    "tvDistortion": "<-1.4%"
+   }
+  ]
+ },
+ {
+  "partNo": "TS-4013T-A01",
+  "ttl": 14.11,
+  "efl": 0.83,
+  "fNo": 2,
+  "mbfl": 1.69,
+  "maxImageCircle": 4,
+  "mount": "M12*0.5",
+  "construction": "2G4P+Plastic",
+  "ipRating": "IPX7 or IP69K",
+  "dimensions": "φ14/16*12.42",
+  "operatingTemp": {
+   "min": -40,
+   "max": 85
+  },
+  "storageTemp": {
+   "min": -40,
+   "max": 90
+  },
+  "sensors": [
+   {
+    "size": "1/4''",
+    "fovD": 220,
+    "fovH": 210,
+    "fovV": 158
+   },
+   {
+    "size": "1/3''",
+    "fovD": 220,
+    "fovH": 220,
+    "fovV": 190
+   }
+  ]
+ },
+ {
+  "partNo": "TS-1817I-A00",
+  "ttl": 16.73,
+  "efl": 5.6,
+  "fNo": "F2.4",
+  "mbfl": 5.06,
+  "maxImageCircle": 9.7,
+  "mount": "M12*0.5",
+  "construction": "All Glass +Metal",
+  "ipRating": "As Required",
+  "dimensions": "φ14*11.67",
+  "operatingTemp": {
+   "min": -40,
+   "max": 85
+  },
+  "storageTemp": {
+   "min": -40,
+   "max": 90
+  },
+  "sensors": [
+   {
+    "size": "1/1.7''(16:9)",
+    "fovD": 90,
+    "fovH": 79,
+    "fovV": 45
+   }
+  ]
+ },
+ {
+  "partNo": "TS-2818S-A02",
+  "ttl": 16.64,
+  "efl": 2.2,
+  "fNo": 2,
+  "mbfl": 2.16,
+  "maxImageCircle": 6.9,
+  "mount": "M12*0.5",
+  "construction": "All Glass+Metal",
+  "ipRating": "IPX7 or IP69K",
+  "dimensions": "φ14/16*14.48",
+  "operatingTemp": {
+   "min": -40,
+   "max": 85
+  },
+  "storageTemp": {
+   "min": -40,
+   "max": 90
+  },
+  "sensors": [
+   {
+    "size": "1/2.7''",
+    "fovD": 188,
+    "fovH": 160,
+    "fovV": 85
+   },
+   {
+    "size": "1/2.3''",
+    "fovD": 200,
+    "fovH": 176,
+    "fovV": 130
+   }
+  ]
+ },
+ {
+  "partNo": "TS-2323O-A17",
+  "ttl": 23,
+  "efl": 3.2,
+  "fNo": 1.8,
+  "mbfl": 5.91,
+  "maxImageCircle": 8.2,
+  "mount": "M12*0.5",
+  "construction": "All Glass +Metal",
+  "dimensions": "φ17*17.09",
+  "operatingTemp": {
+   "min": -40,
+   "max": 85
+  },
+  "storageTemp": {
+   "min": -40,
+   "max": 90
+  },
+  "sensors": [
+   {
+    "size": "1/2.3''",
+    "fovD": 152,
+    "fovH": 117,
+    "fovV": 86,
+    "tvDistortion": "<-30%"
+   },
+   {
+    "size": "1/2.7''",
+    "fovD": 124,
+    "fovH": 107,
+    "fovV": 59,
+    "tvDistortion": "<-25%"
+   }
+  ]
+ },
+ {
+  "partNo": "TS-2918X-A18",
+  "ttl": 17.75,
+  "efl": 1.26,
+  "fNo": 2.2,
+  "mbfl": 1.84,
+  "maxImageCircle": 4.9,
+  "mount": "M12*0.5",
+  "construction": "All Glass+Metal",
+  "ipRating": "IPX7 or IP69K",
+  "dimensions": "φ18*15.91",
+  "operatingTemp": {
+   "min": -40,
+   "max": 85
+  },
+  "storageTemp": {
+   "min": -40,
+   "max": 90
+  },
+  "sensors": [
+   {
+    "size": "1/2.7''",
+    "fovD": 240,
+    "fovH": 240,
+    "fovV": 150
+   },
+   {
+    "size": "1/2.3''",
+    "fovD": 240,
+    "fovH": 240,
+    "fovV": 222
+   }
+  ]
+ },
+ {
+  "partNo": "TS-2015E-A00",
+  "ttl": 15.02,
+  "efl": 10.5,
+  "fNo": 4,
+  "mbfl": 5.06,
+  "maxImageCircle": 9.6,
+  "mount": "M12*0.5",
+  "construction": "All Glass +Metal",
+  "dimensions": "φ14*17.05",
+  "operatingTemp": {
+   "min": -40,
+   "max": 85
+  },
+  "storageTemp": {
+   "min": -40,
+   "max": 90
+  },
+  "sensors": [
+   {
+    "size": "1/2.5''",
+    "fovD": 38,
+    "fovH": 33,
+    "fovV": 19,
+    "tvDistortion": "<-1%"
+   },
+   {
+    "size": "1/2''",
+    "fovD": 46,
+    "fovH": 40,
+    "fovV": 28,
+    "tvDistortion": "<-1.4%"
+   }
+  ]
+ },
+ {
+  "partNo": "TS-2732K-A00",
+  "ttl": 38.4,
+  "efl": 4,
+  "fNo": 0.9,
+  "mbfl": 5.06,
+  "maxImageCircle": 6.6,
+  "mount": "M12*0.5",
+  "construction": "All Glass +Metal",
+  "dimensions": "φ18*33.34",
+  "operatingTemp": {
+   "min": -40,
+   "max": 85
+  },
+  "storageTemp": {
+   "min": -40,
+   "max": 90
+  },
+  "sensors": [
+   {
+    "size": "1/2.7''",
+    "fovD": 132,
+    "fovH": 111,
+    "fovV": 59,
+    "tvDistortion": "<-18%"
+   }
+  ]
+ },
+ {
+  "partNo": "TS-1825I-A20",
+  "ttl": 25.3,
+  "efl": 4.2,
+  "fNo": 2.8,
+  "mbfl": 2.21,
+  "maxImageCircle": 9.6,
+  "mount": "M12*0.5",
+  "construction": "All Glass +Metal",
+  "dimensions": "φ20*23.09",
+  "operatingTemp": {
+   "min": -20,
+   "max": 80
+  },
+  "storageTemp": {
+   "min": -40,
+   "max": 90
+  },
+  "sensors": [
+   {
+    "size": "1/1.8''",
+    "fovD": 93,
+    "fovH": 81,
+    "fovV": 65,
+    "tvDistortion": "<-0.5%"
+   },
+   {
+    "size": "1/2.3''",
+    "fovD": 78,
+    "fovH": 68,
+    "fovV": 55,
+    "tvDistortion": "<-0.3%"
+   }
+  ]
+ },
+ {
+  "partNo": "TS-2717O-A00",
+  "ttl": 16.81,
+  "efl": 3.2,
+  "fNo": 2.2,
+  "mbfl": 3.68,
+  "maxImageCircle": 6.9,
+  "mount": "M12*0.5",
+  "construction": "All Glass +Metal",
+  "dimensions": "φ14*13.13",
+  "operatingTemp": {
+   "min": -40,
+   "max": 85
+  },
+  "storageTemp": {
+   "min": -40,
+   "max": 90
+  },
+  "sensors": [
+   {
+    "size": "1/2.7''",
+    "fovD": 150,
+    "fovH": 118,
+    "fovV": 60,
+    "tvDistortion": "<-32%"
+   },
+   {
+    "size": "1/3''",
+    "fovD": 128,
+    "fovH": 105,
+    "fovV": 54,
+    "tvDistortion": "<-26%"
+   }
+  ]
+ },
+ {
+  "partNo": "TS-2722L-B00",
+  "ttl": 22.3,
+  "efl": 1.65,
+  "fNo": 2,
+  "mbfl": 5.2,
+  "maxImageCircle": 8.3,
+  "mount": "M12*0.5",
+  "resolution": "4K/8MP",
+  "dimensions": "φ14*17.1",
+  "operatingTemp": {
+   "min": -20,
+   "max": 70
+  },
+  "storageTemp": {
+   "min": -40,
+   "max": 80
+  },
+  "sensors": [
+   {
+    "size": "1/2.8''",
+    "fovD": 118,
+    "fovH": 110,
+    "fovV": 84,
+    "tvDistortion": "<-1%"
+   },
+   {
+    "size": "1/2.7''",
+    "fovD": 120,
+    "fovH": 115,
+    "fovV": 85,
+    "tvDistortion": "<-1.5%"
+   }
+  ]
+ },
+ {
+  "partNo": "TS-2721O-A00",
+  "ttl": 21.15,
+  "efl": 2.9,
+  "fNo": 2.2,
+  "mbfl": 5.3,
+  "maxImageCircle": 6.9,
+  "mount": "M12*0.5",
+  "construction": "2G3P+Plastic",
+  "dimensions": "φ14*15.85",
+  "operatingTemp": {
+   "min": -20,
+   "max": 75
+  },
+  "storageTemp": {
+   "min": -25,
+   "max": 80
+  },
+  "sensors": [
+   {
+    "size": "1/3''",
+    "fovD": 132,
+    "fovH": 116,
+    "fovV": 60,
+    "tvDistortion": "<-22%"
+   },
+   {
+    "size": "1/2.7''",
+    "fovD": 148,
+    "fovH": 122,
+    "fovV": 64,
+    "tvDistortion": "<-30%"
+   }
+  ]
+ },
+ {
+  "partNo": "TS-2723N-B00",
+  "ttl": 22.2,
+  "efl": 3.2,
+  "fNo": 1.6,
+  "mbfl": 5.35,
+  "maxImageCircle": 7,
+  "mount": "M12*0.5",
+  "construction": "4E+Plastic",
+  "dimensions": "φ14*16.85",
+  "operatingTemp": {
+   "min": -20,
+   "max": 75
+  },
+  "storageTemp": {
+   "min": -25,
+   "max": 80
+  },
+  "sensors": [
+   {
+    "size": "1/3''",
+    "fovD": 120,
+    "fovH": 103,
+    "fovV": 55,
+    "tvDistortion": "<-16%"
+   },
+   {
+    "size": "1/2.7''",
+    "fovD": 134,
+    "fovH": 112,
+    "fovV": 59,
+    "tvDistortion": "<-19%"
+   }
+  ]
+ },
+ {
+  "partNo": "TS-2316Q-A00",
+  "ttl": 15.89,
+  "efl": 2.95,
+  "fNo": 2,
+  "mbfl": 2.88,
+  "maxImageCircle": 8.2,
+  "mount": "M12*0.5",
+  "construction": "4G3P+Metal",
+  "dimensions": "φ14*13.01",
+  "operatingTemp": {
+   "min": -20,
+   "max": 75
+  },
+  "storageTemp": {
+   "min": -25,
+   "max": 80
+  },
+  "sensors": [
+   {
+    "size": "1/2.5''",
+    "fovD": 143,
+    "fovH": 125,
+    "fovV": 69,
+    "tvDistortion": "<-33%"
+   },
+   {
+    "size": "1/2.3''",
+    "fovD": 168,
+    "fovH": 126,
+    "fovV": 92,
+    "tvDistortion": "<-40%"
+   }
+  ]
+ },
+ {
+  "partNo": "TS-2323O-A17",
+  "ttl": 23,
+  "efl": 3.2,
+  "fNo": 1.8,
+  "mbfl": 5.91,
+  "maxImageCircle": 8.2,
+  "mount": "M12*0.5",
+  "construction": "All Glass +Metal",
+  "dimensions": "φ17*17.09",
+  "operatingTemp": {
+   "min": -40,
+   "max": 85
+  },
+  "storageTemp": {
+   "min": -40,
+   "max": 90
+  },
+  "sensors": [
+   {
+    "size": "1/2.5''",
+    "fovD": 136,
+    "fovH": 116,
+    "fovV": 65,
+    "tvDistortion": "<-25%"
+   },
+   {
+    "size": "1/2.3''",
+    "fovD": 152,
+    "fovH": 117,
+    "fovV": 86,
+    "tvDistortion": "<-35%"
+   }
+  ]
+ },
+ {
+  "partNo": "TS-2316M-A00",
+  "ttl": 15.91,
+  "efl": 3.65,
+  "fNo": 2,
+  "mbfl": 3.68,
+  "maxImageCircle": 8.2,
+  "mount": "M12*0.5",
+  "construction": "All Glass +Metal",
+  "dimensions": "φ14*12.23",
+  "operatingTemp": {
+   "min": -40,
+   "max": 85
+  },
+  "storageTemp": {
+   "min": -40,
+   "max": 90
+  },
+  "sensors": [
+   {
+    "size": "1/2.5''",
+    "fovD": 132,
+    "fovH": 110,
+    "fovV": 58,
+    "tvDistortion": "<-28%"
+   },
+   {
+    "size": "1/2.3''",
+    "fovD": 148,
+    "fovH": 112,
+    "fovV": 76,
+    "tvDistortion": "<-35%"
+   }
+  ]
+ },
+ {
+  "partNo": "TS-1823N-A00",
+  "ttl": 23,
+  "efl": 4,
+  "fNo": 2.8,
+  "mbfl": 5.93,
+  "maxImageCircle": 10.2,
+  "mount": "M12*0.5",
+  "construction": "All Glass +Metal",
+  "dimensions": "φ14*17.07",
+  "operatingTemp": {
+   "min": -40,
+   "max": 85
+  },
+  "storageTemp": {
+   "min": -40,
+   "max": 90
+  },
+  "sensors": [
+   {
+    "size": "1/2.3''",
+    "fovD": 118,
+    "fovH": 93,
+    "fovV": 69,
+    "tvDistortion": "<-20%"
+   },
+   {
+    "size": "1/1.8''",
+    "fovD": 135,
+    "fovH": 110,
+    "fovV": 73,
+    "tvDistortion": "<-25%"
+   }
+  ]
+ },
+ {
+  "partNo": "TS-1825I-A20",
+  "ttl": 25.3,
+  "efl": 4.2,
+  "fNo": 2.8,
+  "mbfl": 2.21,
+  "maxImageCircle": 9.6,
+  "mount": "M12*0.5",
+  "construction": "All Glass +Metal",
+  "dimensions": "φ20*23.09",
+  "operatingTemp": {
+   "min": -20,
+   "max": 80
+  },
+  "storageTemp": {
+   "min": -40,
+   "max": 90
+  },
+  "sensors": [
+   {
+    "size": "1/2.3''",
+    "fovD": 78,
+    "fovH": 68,
+    "fovV": 55,
+    "tvDistortion": "<-0.3%"
+   },
+   {
+    "size": "1/1.8''",
+    "fovD": 93,
+    "fovH": 81,
+    "fovV": 65,
+    "tvDistortion": "<-0.5%"
+   }
+  ]
+ },
+ {
+  "partNo": "TS-2322H-A00",
+  "ttl": 22,
+  "efl": 4.28,
+  "fNo": 2.2,
+  "mbfl": 2.55,
+  "maxImageCircle": 8.3,
+  "mount": "M12*0.5",
+  "construction": "4G2P+Metal",
+  "dimensions": "φ14*19.45",
+  "operatingTemp": {
+   "min": -20,
+   "max": 75
+  },
+  "storageTemp": {
+   "min": -25,
+   "max": 80
+  },
+  "sensors": [
+   {
+    "size": "1/2.5''",
+    "fovD": 78,
+    "fovH": 66,
+    "fovV": 36,
+    "tvDistortion": "<-1%"
+   },
+   {
+    "size": "1/2.3''",
+    "fovD": 82,
+    "fovH": 69,
+    "fovV": 55,
+    "tvDistortion": "<-1.5%"
+   }
+  ]
+ },
+ {
+  "partNo": "TS-1817I-A00",
+  "ttl": 16.73,
+  "efl": 5.6,
+  "fNo": 2.4,
+  "mbfl": 5.06,
+  "maxImageCircle": 9.7,
+  "mount": "M12*0.5",
+  "construction": "All Glass +Metal",
+  "dimensions": "φ14*11.67",
+  "operatingTemp": {
+   "min": -40,
+   "max": 85
+  },
+  "storageTemp": {
+   "min": -40,
+   "max": 90
+  },
+  "sensors": [
+   {
+    "size": "1/2.3''",
+    "fovD": 82,
+    "fovH": 62,
+    "fovV": 44,
+    "tvDistortion": "<-10%"
+   },
+   {
+    "size": "1/1.8''",
+    "fovD": 93,
+    "fovH": 78,
+    "fovV": 50,
+    "tvDistortion": "<-12%"
+   }
+  ]
+ },
+ {
+  "partNo": "TS-2721F-A00",
+  "ttl": 21.43,
+  "efl": 6.5,
+  "fNo": 2,
+  "mbfl": 6.55,
+  "maxImageCircle": 8.8,
+  "mount": "M12*0.5",
+  "construction": "All Glass +Metal",
+  "dimensions": "φ14*15.45",
+  "operatingTemp": {
+   "min": -40,
+   "max": 85
+  },
+  "storageTemp": {
+   "min": -40,
+   "max": 90
+  },
+  "sensors": [
+   {
+    "size": "1/2.5''",
+    "fovD": 62,
+    "fovH": 53,
+    "fovV": 31,
+    "tvDistortion": "<-10%"
+   },
+   {
+    "size": "1/2.3''",
+    "fovD": 64,
+    "fovH": 51,
+    "fovV": 40,
+    "tvDistortion": "<-12%"
+   }
+  ]
+ },
+ {
+  "partNo": "TS-2015E-A00",
+  "ttl": 15.02,
+  "efl": 10.5,
+  "fNo": 4,
+  "mbfl": 5.06,
+  "maxImageCircle": 9.6,
+  "mount": "M12*0.5",
+  "construction": "All Glass +Metal",
+  "dimensions": "φ14*17.05",
+  "operatingTemp": {
+   "min": -40,
+   "max": 85
+  },
+  "storageTemp": {
+   "min": -40,
+   "max": 90
+  },
+  "sensors": [
+   {
+    "size": "1/2.5''",
+    "fovD": 38,
+    "fovH": 33,
+    "fovV": 19,
+    "tvDistortion": "<-1%"
+   },
+   {
+    "size": "1/2''",
+    "fovD": 46,
+    "fovH": 40,
+    "fovV": 28,
+    "tvDistortion": "<-1.4%"
+   }
+  ]
+ },
+ {
+  "partNo": "TS-2716C-A00",
+  "ttl": 16,
+  "efl": 16,
+  "fNo": 4.8,
+  "mbfl": 2.89,
+  "maxImageCircle": 7.6,
+  "mount": "M12*0.5",
+  "construction": "All glass+Metal",
+  "dimensions": "φ14*13.11",
+  "operatingTemp": {
+   "min": -40,
+   "max": 85
+  },
+  "storageTemp": {
+   "min": -40,
+   "max": 90
+  },
+  "sensors": [
+   {
+    "size": "1/3''",
+    "fovD": 22,
+    "fovH": 20,
+    "fovV": 11,
+    "tvDistortion": "<-0.1%"
+   },
+   {
+    "size": "1/2.5''",
+    "fovD": 27,
+    "fovH": 23,
+    "fovV": 13,
+    "tvDistortion": "<-0.5%"
+   }
+  ]
+ },
+ {
+  "partNo": "TS-2816T-A01",
+  "ttl": 15.89,
+  "efl": 1.83,
+  "fNo": 2.4,
+  "mbfl": 2.63,
+  "maxImageCircle": 6.8,
+  "mount": "M12*0.5",
+  "construction": "All Glass+Metal",
+  "ipRating": "IPX7 or IP69K",
+  "dimensions": "φ14/16*13.26",
+  "operatingTemp": {
+   "min": -40,
+   "max": 85
+  },
+  "storageTemp": {
+   "min": -40,
+   "max": 90
+  },
+  "sensors": [
+   {
+    "size": "1/2.7''",
+    "fovD": 212,
+    "fovH": 180,
+    "fovV": 102
+   },
+   {
+    "size": "1/2.3''",
+    "fovD": 220,
+    "fovH": 198,
+    "fovV": 150
+   }
+  ]
+ },
+ {
+  "partNo": "TS-1817I-A00",
+  "ttl": 16.73,
+  "efl": 5.6,
+  "fNo": 2.4,
+  "mbfl": 5.06,
+  "maxImageCircle": 9.7,
+  "mount": "M12*0.5",
+  "construction": "All Glass +Metal",
+  "dimensions": "φ14*11.67",
+  "operatingTemp": {
+   "min": -40,
+   "max": 85
+  },
+  "storageTemp": {
+   "min": -40,
+   "max": 90
+  },
+  "sensors": [
+   {
+    "size": "1/2.3''",
+    "fovD": 82,
+    "fovH": 62,
+    "fovV": 44,
+    "tvDistortion": "<-10%"
+   },
+   {
+    "size": "1/1.8''",
+    "fovD": 93,
+    "fovH": 78,
+    "fovV": 50,
+    "tvDistortion": "<-12%"
+   }
+  ]
+ },
+ {
+  "partNo": "TS-2322H-A00",
+  "ttl": 22,
+  "efl": 4.28,
+  "fNo": 2.2,
+  "mbfl": 2.55,
+  "maxImageCircle": 8.3,
+  "mount": "M12*0.5",
+  "construction": "4G2P+Metal",
+  "dimensions": "φ14*19.45",
+  "operatingTemp": {
+   "min": -20,
+   "max": 75
+  },
+  "storageTemp": {
+   "min": -25,
+   "max": 80
+  },
+  "sensors": [
+   {
+    "size": "1/2.3''",
+    "fovD": 82,
+    "fovH": 69,
+    "fovV": 55,
+    "tvDistortion": "<-1.5%"
+   },
+   {
+    "size": "1/2.5''",
+    "fovD": 78,
+    "fovH": 66,
+    "fovV": 36,
+    "tvDistortion": "<-1%"
+   }
+  ]
+ },
+ {
+  "partNo": "TS-1823N-A00",
+  "ttl": 23,
+  "efl": 4,
+  "fNo": 2.8,
+  "mbfl": 5.93,
+  "maxImageCircle": 10.2,
+  "mount": "M12*0.5",
+  "construction": "All Glass +Metal",
+  "dimensions": "φ14*17.07",
+  "operatingTemp": {
+   "min": -40,
+   "max": 85
+  },
+  "storageTemp": {
+   "min": -40,
+   "max": 90
+  },
+  "sensors": [
+   {
+    "size": "1/2.3''",
+    "fovD": 118,
+    "fovH": 93,
+    "fovV": 69,
+    "tvDistortion": "<-20%"
+   },
+   {
+    "size": "1/1.8''",
+    "fovD": 135,
+    "fovH": 110,
+    "fovV": 73,
+    "tvDistortion": "<-25%"
+   }
+  ]
+ },
+ {
+  "partNo": "TS-1830G-A00",
+  "ttl": 30,
+  "efl": 6,
+  "fNo": 1,
+  "mbfl": 5.24,
+  "maxImageCircle": 9.2,
+  "mount": "M16*0.5",
+  "resolution": "4K/8MP",
+  "dimensions": "φ18*24.77",
+  "operatingTemp": {
+   "min": -20,
+   "max": 70
+  },
+  "storageTemp": {
+   "min": -25,
+   "max": 80
+  },
+  "sensors": [
+   {
+    "size": "1/1.8''",
+    "fovD": 69,
+    "fovH": 60,
+    "fovV": 34,
+    "tvDistortion": "<-3%"
+   }
+  ]
+ },
+ {
+  "partNo": "TS-2019D-A00",
+  "ttl": 18.72,
+  "efl": 10,
+  "fNo": 6,
+  "mbfl": 6.3,
+  "maxImageCircle": 8.5,
+  "mount": "M12*0.5",
+  "construction": "6E",
+  "dimensions": "φ14*12.4",
+  "operatingTemp": {
+   "min": -20,
+   "max": 70
+  },
+  "storageTemp": {
+   "min": -40,
+   "max": 80
+  },
+  "sensors": [
+   {
+    "size": "1/2''",
+    "fovD": 42,
+    "fovH": 36,
+    "fovV": 25,
+    "tvDistortion": "<-0.8%"
+   },
+   {
+    "size": "1/2.5''",
+    "fovD": 34,
+    "fovH": 30,
+    "fovV": 18,
+    "tvDistortion": "<-0.6%"
+   }
+  ]
+ },
+ {
+  "partNo": "TS-2314T-A10",
+  "ttl": 14,
+  "efl": 1.8,
+  "fNo": 2,
+  "mbfl": 2.33,
+  "maxImageCircle": 4.7,
+  "mount": "M7*0.35",
+  "construction": "All Glass +Metal",
+  "dimensions": "φ10*11.67",
+  "operatingTemp": {
+   "min": -40,
+   "max": 85
+  },
+  "storageTemp": {
+   "min": -40,
+   "max": 90
+  },
+  "sensors": [
+   {
+    "size": "1/4''",
+    "fovD": 177,
+    "fovH": 136,
+    "fovV": 79,
+    "tvDistortion": "<-45%"
+   },
+   {
+    "size": "1/2.8''",
+    "fovD": 200,
+    "fovH": 200,
+    "fovV": 105,
+    "tvDistortion": "<-52%"
+   }
+  ]
+ },
+ {
+  "partNo": "TS-2918X-A18",
+  "ttl": 17.75,
+  "efl": 1.26,
+  "fNo": 2.2,
+  "mbfl": 1.84,
+  "maxImageCircle": 4.9,
+  "mount": "M12*0.5",
+  "construction": "All Glass+Metal",
+  "ipRating": "IPX7 or IP69K",
+  "dimensions": "φ18*15.91",
+  "operatingTemp": {
+   "min": -40,
+   "max": 85
+  },
+  "storageTemp": {
+   "min": -40,
+   "max": 90
+  },
+  "sensors": [
+   {
+    "size": "1/2.7''",
+    "fovD": 240,
+    "fovH": 240,
+    "fovV": 150
+   },
+   {
+    "size": "1/2.3''",
+    "fovD": 240,
+    "fovH": 240,
+    "fovV": 222
+   }
+  ]
+ },
+ {
+  "partNo": "TS-2716C-A00",
+  "ttl": 16,
+  "efl": 16,
+  "fNo": 4.8,
+  "mbfl": 2.89,
+  "maxImageCircle": 7.6,
+  "mount": "M12*0.5",
+  "construction": "All glass+Metal",
+  "dimensions": "φ14*13.11",
+  "operatingTemp": {
+   "min": -40,
+   "max": 85
+  },
+  "storageTemp": {
+   "min": -40,
+   "max": 90
+  },
+  "sensors": [
+   {
+    "size": "1/3''",
+    "fovD": 22,
+    "fovH": 20,
+    "fovV": 11,
+    "tvDistortion": "<-0.1%"
+   },
+   {
+    "size": "1/2.5''",
+    "fovD": 27,
+    "fovH": 23,
+    "fovV": 13,
+    "tvDistortion": "<-0.5%"
+   }
+  ]
+ },
+ {
+  "partNo": "TS-2722L-B00",
+  "ttl": 22.3,
+  "efl": 1.65,
+  "fNo": 2,
+  "mbfl": 5.2,
+  "maxImageCircle": 8.3,
+  "mount": "M12*0.5",
+  "resolution": "4K/8MP",
+  "dimensions": "φ14*17.1",
+  "operatingTemp": {
+   "min": -20,
+   "max": 70
+  },
+  "storageTemp": {
+   "min": -40,
+   "max": 80
+  },
+  "sensors": [
+   {
+    "size": "1/2.8''",
+    "fovD": 118,
+    "fovH": 110,
+    "fovV": 84,
+    "tvDistortion": "<-1%"
+   }
+  ]
+ },
+ {
+  "partNo": "TS-2721O-A00",
+  "ttl": 21.15,
+  "efl": 2.9,
+  "fNo": 2.2,
+  "mbfl": 5.3,
+  "maxImageCircle": 6.9,
+  "mount": "M12*0.5",
+  "construction": "2G3P+Plastic",
+  "dimensions": "φ14*15.85",
+  "operatingTemp": {
+   "min": -20,
+   "max": 75
+  },
+  "storageTemp": {
+   "min": -25,
+   "max": 80
+  },
+  "sensors": [
+   {
+    "size": "1/3''",
+    "fovD": 132,
+    "fovH": 116,
+    "fovV": 60,
+    "tvDistortion": "<-22%"
+   },
+   {
+    "size": "1/2.7''",
+    "fovD": 148,
+    "fovH": 122,
+    "fovV": 64,
+    "tvDistortion": "<-30%"
+   }
+  ]
+ },
+ {
+  "partNo": "TS-2723N-B00",
+  "ttl": 22.2,
+  "efl": 3.2,
+  "fNo": 1.6,
+  "mbfl": 5.35,
+  "maxImageCircle": 7,
+  "mount": "M12*0.5",
+  "construction": "4E+Plastic",
+  "dimensions": "φ14*16.85",
+  "operatingTemp": {
+   "min": -20,
+   "max": 75
+  },
+  "storageTemp": {
+   "min": -25,
+   "max": 80
+  },
+  "sensors": [
+   {
+    "size": "1/3''",
+    "fovD": 120,
+    "fovH": 103,
+    "fovV": 55,
+    "tvDistortion": "<-16%"
+   },
+   {
+    "size": "1/2.7''",
+    "fovD": 134,
+    "fovH": 112,
+    "fovV": 59,
+    "tvDistortion": "<-19%"
+   }
+  ]
+ },
+ {
+  "partNo": "TS-2316Q-A00",
+  "ttl": 15.89,
+  "efl": 2.95,
+  "fNo": 2,
+  "mbfl": 2.88,
+  "maxImageCircle": 8.2,
+  "mount": "M12*0.5",
+  "construction": "4G3P+Metal",
+  "dimensions": "φ14*13.01",
+  "operatingTemp": {
+   "min": -20,
+   "max": 75
+  },
+  "storageTemp": {
+   "min": -25,
+   "max": 80
+  },
+  "sensors": [
+   {
+    "size": "1/2.5''",
+    "fovD": 143,
+    "fovH": 125,
+    "fovV": 69,
+    "tvDistortion": "<-33%"
+   },
+   {
+    "size": "1/2.3''",
+    "fovD": 168,
+    "fovH": 126,
+    "fovV": 92,
+    "tvDistortion": "<-40%"
+   }
+  ]
+ },
+ {
+  "partNo": "TS-2323O-A17",
+  "ttl": 23,
+  "efl": 3.2,
+  "fNo": 1.8,
+  "mbfl": 5.91,
+  "maxImageCircle": 8.2,
+  "mount": "M12*0.5",
+  "construction": "All Glass +Metal",
+  "dimensions": "φ17*17.09",
+  "operatingTemp": {
+   "min": -40,
+   "max": 85
+  },
+  "storageTemp": {
+   "min": -40,
+   "max": 90
+  },
+  "sensors": [
+   {
+    "size": "1/2.5''",
+    "fovD": 136,
+    "fovH": 116,
+    "fovV": 65,
+    "tvDistortion": "<-25%"
+   },
+   {
+    "size": "1/2.3''",
+    "fovD": 152,
+    "fovH": 117,
+    "fovV": 86,
+    "tvDistortion": "<-35%"
+   }
+  ]
+ },
+ {
+  "partNo": "TS-2316M-A00",
+  "ttl": 15.91,
+  "efl": 3.65,
+  "fNo": 2,
+  "mbfl": 3.68,
+  "maxImageCircle": 8.2,
+  "mount": "M12*0.5",
+  "construction": "All Glass +Metal",
+  "dimensions": "φ14*12.23",
+  "operatingTemp": {
+   "min": -40,
+   "max": 85
+  },
+  "storageTemp": {
+   "min": -40,
+   "max": 90
+  },
+  "sensors": [
+   {
+    "size": "1/2.5''",
+    "fovD": 132,
+    "fovH": 110,
+    "fovV": 58,
+    "tvDistortion": "<-28%"
+   },
+   {
+    "size": "1/2.3''",
+    "fovD": 148,
+    "fovH": 112,
+    "fovV": 76,
+    "tvDistortion": "<-35%"
+   }
+  ]
+ },
+ {
+  "partNo": "TS-1823N-A00",
+  "ttl": 23,
+  "efl": 4,
+  "fNo": 2.8,
+  "mbfl": 5.93,
+  "maxImageCircle": 10.2,
+  "mount": "M12*0.5",
+  "construction": "All Glass +Metal",
+  "dimensions": "φ14*17.07",
+  "operatingTemp": {
+   "min": -40,
+   "max": 85
+  },
+  "storageTemp": {
+   "min": -40,
+   "max": 90
+  },
+  "sensors": [
+   {
+    "size": "1/2.3''",
+    "fovD": 118,
+    "fovH": 93,
+    "fovV": 69,
+    "tvDistortion": "<-20%"
+   },
+   {
+    "size": "1/1.8''",
+    "fovD": 135,
+    "fovH": 110,
+    "fovV": 73,
+    "tvDistortion": "<-25%"
+   }
+  ]
+ },
+ {
+  "partNo": "TS-1825I-A20",
+  "ttl": 25.3,
+  "efl": 4.2,
+  "fNo": 2.8,
+  "mbfl": 2.21,
+  "maxImageCircle": 9.6,
+  "mount": "M12*0.5",
+  "construction": "All Glass +Metal",
+  "dimensions": "φ20*23.09",
+  "operatingTemp": {
+   "min": -20,
+   "max": 80
+  },
+  "storageTemp": {
+   "min": -40,
+   "max": 90
+  },
+  "sensors": [
+   {
+    "size": "1/2.3''",
+    "fovD": 78,
+    "fovH": 68,
+    "fovV": 55,
+    "tvDistortion": "<-0.3%"
+   },
+   {
+    "size": "1/1.8''",
+    "fovD": 93,
+    "fovH": 81,
+    "fovV": 65,
+    "tvDistortion": "<-0.5%"
+   }
+  ]
+ },
+ {
+  "partNo": "TS-2322H-A00",
+  "ttl": 22,
+  "efl": 4.28,
+  "fNo": 2.2,
+  "mbfl": 2.55,
+  "maxImageCircle": 8.3,
+  "mount": "M12*0.5",
+  "construction": "4G2P+Metal",
+  "dimensions": "φ14*19.45",
+  "operatingTemp": {
+   "min": -20,
+   "max": 75
+  },
+  "storageTemp": {
+   "min": -25,
+   "max": 80
+  },
+  "sensors": [
+   {
+    "size": "1/2.5''",
+    "fovD": 78,
+    "fovH": 66,
+    "fovV": 36,
+    "tvDistortion": "<-1%"
+   },
+   {
+    "size": "1/2.3''",
+    "fovD": 82,
+    "fovH": 69,
+    "fovV": 55,
+    "tvDistortion": "<-1.5%"
+   }
+  ]
+ },
+ {
+  "partNo": "TS-1817I-A00",
+  "ttl": 16.73,
+  "efl": 5.6,
+  "fNo": 2.4,
+  "mbfl": 5.06,
+  "maxImageCircle": 9.7,
+  "mount": "M12*0.5",
+  "construction": "All Glass +Metal",
+  "dimensions": "φ14*11.67",
+  "operatingTemp": {
+   "min": -40,
+   "max": 85
+  },
+  "storageTemp": {
+   "min": -40,
+   "max": 90
+  },
+  "sensors": [
+   {
+    "size": "1/2.3''",
+    "fovD": 82,
+    "fovH": 62,
+    "fovV": 44,
+    "tvDistortion": "<-10%"
+   },
+   {
+    "size": "1/1.8''",
+    "fovD": 93,
+    "fovH": 78,
+    "fovV": 50,
+    "tvDistortion": "<-12%"
+   }
+  ]
+ },
+ {
+  "partNo": "TS-2721F-A00",
+  "ttl": 21.43,
+  "efl": 6.5,
+  "fNo": 2,
+  "mbfl": 6.55,
+  "maxImageCircle": 8.8,
+  "mount": "M12*0.5",
+  "construction": "All Glass +Metal",
+  "dimensions": "φ14*15.45",
+  "operatingTemp": {
+   "min": -40,
+   "max": 85
+  },
+  "storageTemp": {
+   "min": -40,
+   "max": 90
+  },
+  "sensors": [
+   {
+    "size": "1/2.5''",
+    "fovD": 62,
+    "fovH": 53,
+    "fovV": 31,
+    "tvDistortion": "<-10%"
+   },
+   {
+    "size": "1/2.3''",
+    "fovD": 64,
+    "fovH": 51,
+    "fovV": 40,
+    "tvDistortion": "<-12%"
+   }
+  ]
+ },
+ {
+  "partNo": "TS-2015E-A00",
+  "ttl": 15.02,
+  "efl": 10.5,
+  "fNo": 4,
+  "mbfl": 5.06,
+  "maxImageCircle": 9.6,
+  "mount": "M12*0.5",
+  "construction": "All Glass +Metal",
+  "dimensions": "φ14*17.05",
+  "operatingTemp": {
+   "min": -40,
+   "max": 85
+  },
+  "storageTemp": {
+   "min": -40,
+   "max": 90
+  },
+  "sensors": [
+   {
+    "size": "1/2.5''",
+    "fovD": 38,
+    "fovH": 33,
+    "fovV": 19,
+    "tvDistortion": "<-1%"
+   },
+   {
+    "size": "1/2''",
+    "fovD": 46,
+    "fovH": 40,
+    "fovV": 28,
+    "tvDistortion": "<-1.4%"
+   }
+  ]
+ },
+ {
+  "partNo": "TS-2716C-A00",
+  "ttl": 16,
+  "efl": 16,
+  "fNo": 4.8,
+  "mbfl": 2.89,
+  "maxImageCircle": 7.6,
+  "mount": "M12*0.5",
+  "construction": "All glass+Metal",
+  "dimensions": "φ14*13.11",
+  "operatingTemp": {
+   "min": -40,
+   "max": 85
+  },
+  "storageTemp": {
+   "min": -40,
+   "max": 90
+  },
+  "sensors": [
+   {
+    "size": "1/3''",
+    "fovD": 22,
+    "fovH": 20,
+    "fovV": 11,
+    "tvDistortion": "<-0.1%"
+   },
+   {
+    "size": "1/2.5''",
+    "fovD": 27,
+    "fovH": 23,
+    "fovV": 13,
+    "tvDistortion": "<-0.5%"
+   }
+  ]
+ }
+]

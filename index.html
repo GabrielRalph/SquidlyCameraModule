@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lens table</title>
+<style>
+:root { color-scheme: light dark; --bg: light-dark(#fff, #16181b); --fg: light-dark(#1b1e22, #e6e8ea);
+  --muted: light-dark(#5d656e, #9aa3ad); --line: light-dark(#dfe3e7, #2e3338);
+  --head: light-dark(#f1f3f5, #202428); --hover: light-dark(#f6f9fc, #1d2126); --accent: light-dark(#0b62b8, #74b4f5); --error: light-dark(#b3261e, #ff9a91); }
+* { box-sizing: border-box; }
+body { margin: 0; padding: 20px; background: var(--bg); color: var(--fg); font: 14px/1.45 system-ui, sans-serif; }
+h1 { font-size: 20px; margin: 0 0 4px; }
+p { margin: 0 0 14px; color: var(--muted); max-width: 90ch; }
+label { display: block; font-weight: 600; margin-bottom: 4px; }
+#filter { width: 100%; padding: 8px 10px; font: 13px/1.4 ui-monospace, Menlo, monospace; color: inherit; background: var(--bg); border: 1px solid var(--line); border-radius: 4px; }
+#filter:focus-visible { outline: 2px solid var(--accent); outline-offset: -1px; }
+#filter[aria-invalid=true] { border-color: var(--error); }
+#status { margin: 4px 0 12px; }
+#status.error { color: var(--error); }
+.wrap { overflow: auto; max-height: calc(100vh - 215px); min-height: 320px; border: 1px solid var(--line); }
+table { border-collapse: separate; border-spacing: 0; width: 100%; white-space: nowrap; font-variant-numeric: tabular-nums; }
+th, td { border-bottom: 1px solid var(--line); text-align: left; }
+td { padding: 7px 12px; }
+th { position: sticky; top: 0; z-index: 1; background: var(--head); padding: 0; }
+th button { all: unset; box-sizing: border-box; width: 100%; padding: 9px 12px; cursor: pointer; font-weight: 600; }
+th button:hover, th[aria-sort] button { color: var(--accent); }
+th button:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+th button::after { content: "↕"; margin-left: 5px; opacity: .35; }
+th[aria-sort] button::after { opacity: 1; }
+th[aria-sort=ascending] button::after { content: "↑"; }
+th[aria-sort=descending] button::after { content: "↓"; }
+.num, .num button { text-align: right; }
+td:first-child { font-weight: 600; }
+tbody tr:hover { background: var(--hover); }
+</style>
+</head>
+<body>
+<h1>Lens table</h1>
+<p id="note"></p>
+<label for="filter">Filter</label>
+<input id="filter" type="text" spellcheck="false" autocomplete="off" autocapitalize="off" aria-describedby="status"
+  placeholder='item.mount == "M12*0.5" &amp;&amp; item.fovD &gt; 30'>
+<p id="status" role="status"></p>
+<div class="wrap"><table><thead><tr id="head"></tr></thead><tbody id="body"></tbody></table></div>
+<script>
+// Generated from lens.json: one entry per part number, sensor lists merged
+const LENSES = [
+  {"partNo":"TS-2721O-A00","ttl":21.15,"efl":2.9,"fNo":2.2,"mbfl":5.3,"maxImageCircle":6.9,"mount":"M12*0.5","construction":"2G3P+Plastic","dimensions":"φ14*15.85","sensors":[{"size":"1/3''","fovD":132,"fovH":116,"fovV":60},{"size":"1/2.7''","fovD":148,"fovH":122,"fovV":64}]},
+  {"partNo":"TS-2723N-B00","ttl":22.2,"efl":3.2,"fNo":1.6,"mbfl":5.35,"maxImageCircle":7,"mount":"M12*0.5","construction":"4E+Plastic","dimensions":"φ14*16.85","sensors":[{"size":"1/3''","fovD":120,"fovH":103,"fovV":55},{"size":"1/2.7''","fovD":134,"fovH":112,"fovV":59}]},
+  {"partNo":"TS-2316Q-A00","ttl":15.89,"efl":2.95,"fNo":2,"mbfl":2.88,"maxImageCircle":8.2,"mount":"M12*0.5","construction":"4G3P+Metal","dimensions":"φ14*13.01","sensors":[{"size":"1/2.5''","fovD":143,"fovH":125,"fovV":69},{"size":"1/2.3''","fovD":168,"fovH":126,"fovV":92}]},
+  {"partNo":"TS-2323O-A17","ttl":23,"efl":3.2,"fNo":1.8,"mbfl":5.91,"maxImageCircle":8.2,"mount":"M12*0.5","construction":"All Glass+Metal","dimensions":"φ17*17.09","sensors":[{"size":"1/2.5''","fovD":136,"fovH":116,"fovV":65},{"size":"1/2.3''","fovD":152,"fovH":117,"fovV":86},{"size":"1/2.7''","fovD":124,"fovH":107,"fovV":59}]},
+  {"partNo":"TS-2316M-A00","ttl":15.91,"efl":3.65,"fNo":2,"mbfl":3.68,"maxImageCircle":8.2,"mount":"M12*0.5","construction":"All Glass+Metal","dimensions":"φ14*12.23","sensors":[{"size":"1/2.5''","fovD":132,"fovH":110,"fovV":58},{"size":"1/2.3''","fovD":148,"fovH":112,"fovV":76}]},
+  {"partNo":"TS-1823N-A00","ttl":23,"efl":4,"fNo":2.8,"mbfl":5.93,"maxImageCircle":10.2,"mount":"M12*0.5","construction":"All Glass+Metal","dimensions":"φ14*17.07","sensors":[{"size":"1/2.3''","fovD":118,"fovH":93,"fovV":69},{"size":"1/1.8''","fovD":135,"fovH":110,"fovV":73}]},
+  {"partNo":"TS-1825I-A20","ttl":25.3,"efl":4.2,"fNo":2.8,"mbfl":2.21,"maxImageCircle":9.6,"mount":"M12*0.5","construction":"All Glass+Metal","dimensions":"φ20*23.09","sensors":[{"size":"1/2.3''","fovD":78,"fovH":68,"fovV":55},{"size":"1/1.8''","fovD":93,"fovH":81,"fovV":65}]},
+  {"partNo":"TS-2322H-A00","ttl":22,"efl":4.28,"fNo":2.2,"mbfl":2.55,"maxImageCircle":8.3,"mount":"M12*0.5","construction":"4G2P+Metal","dimensions":"φ14*19.45","sensors":[{"size":"1/2.5''","fovD":78,"fovH":66,"fovV":36},{"size":"1/2.3''","fovD":82,"fovH":69,"fovV":55}]},
+  {"partNo":"TS-1817I-A00","ttl":16.73,"efl":5.6,"fNo":2.4,"mbfl":5.06,"maxImageCircle":9.7,"mount":"M12*0.5","construction":"All Glass+Metal","dimensions":"φ14*11.67","sensors":[{"size":"1/2.3''","fovD":82,"fovH":62,"fovV":44},{"size":"1/1.8''","fovD":93,"fovH":78,"fovV":50},{"size":"1/1.7''(16:9)","fovD":90,"fovH":79,"fovV":45}]},
+  {"partNo":"TS-2721F-A00","ttl":21.43,"efl":6.5,"fNo":2,"mbfl":6.55,"maxImageCircle":8.8,"mount":"M12*0.5","construction":"All Glass+Metal","dimensions":"φ14*15.45","sensors":[{"size":"1/2.5''","fovD":62,"fovH":53,"fovV":31},{"size":"1/2.3''","fovD":64,"fovH":51,"fovV":40}]},
+  {"partNo":"TS-2015E-A00","ttl":15.02,"efl":10.5,"fNo":4,"mbfl":5.06,"maxImageCircle":9.6,"mount":"M12*0.5","construction":"All Glass+Metal","dimensions":"φ14*17.05","sensors":[{"size":"1/2.5''","fovD":38,"fovH":33,"fovV":19},{"size":"1/2''","fovD":46,"fovH":40,"fovV":28}]},
+  {"partNo":"TS-2716C-A00","ttl":16,"efl":16,"fNo":4.8,"mbfl":2.89,"maxImageCircle":7.6,"mount":"M12*0.5","construction":"All Glass+Metal","dimensions":"φ14*13.11","sensors":[{"size":"1/3''","fovD":22,"fovH":20,"fovV":11},{"size":"1/2.5''","fovD":27,"fovH":23,"fovV":13}]},
+  {"partNo":"TS-2019D-A00","ttl":18.72,"efl":10,"fNo":6,"mbfl":6.3,"maxImageCircle":8.5,"mount":"M12*0.5","construction":"6E","dimensions":"φ14*12.4","sensors":[{"size":"1/2''","fovD":42,"fovH":36,"fovV":25},{"size":"1/2.5''","fovD":34,"fovH":30,"fovV":18}]},
+  {"partNo":"TS-2723C-A00","ttl":22.5,"efl":12,"fNo":2,"mbfl":5.6,"maxImageCircle":7,"mount":"M12*0.5","construction":"6E","dimensions":"φ14*16.9","sensors":[{"size":"1/2.7''","fovD":33,"fovH":29,"fovV":16},{"size":"1/3''","fovD":27,"fovH":23,"fovV":13}]},
+  {"partNo":"TS-1850G-A00","ttl":50.4,"efl":8,"fNo":1,"mbfl":7.78,"maxImageCircle":8.9,"mount":"M16*0.5","construction":"All Glass+Metal","dimensions":"φ22*42.62","sensors":[{"size":"1/1.7''","fovD":65,"fovH":55,"fovV":28}]},
+  {"partNo":"TS-2723D-A00","ttl":22.89,"efl":8,"fNo":2,"mbfl":7.12,"maxImageCircle":6.9,"mount":"M12*0.5","construction":"All Glass+Metal","dimensions":"φ14*15.77","sensors":[{"size":"1/3''","fovD":41,"fovH":38,"fovV":22},{"size":"1/2.7''","fovD":44,"fovH":40,"fovV":23}]},
+  {"partNo":"TS-1266L-A00","ttl":65.1,"efl":7.4,"fNo":1,"mbfl":6.69,"maxImageCircle":12.8,"mount":"M22/C","construction":"All Glass+Metal","dimensions":"φ30*58.41","sensors":[{"size":"1/1.2''","fovD":106,"fovH":91,"fovV":49}]},
+  {"partNo":"TS-3020D-A00","ttl":7.49,"efl":8,"fNo":2.6,"mbfl":1.74,"maxImageCircle":7,"mount":"M12*0.5","construction":"All Glass+Metal","dimensions":"φ14*14.1","sensors":[{"size":"1/3''","fovD":42,"fovH":38,"fovV":22},{"size":"1/2.7''","fovD":46,"fovH":41,"fovV":23}]},
+  {"partNo":"TS-4013T-A01","ttl":14.11,"efl":0.83,"fNo":2,"mbfl":1.69,"maxImageCircle":4,"mount":"M12*0.5","construction":"2G4P+Plastic","dimensions":"φ14/16*12.42","sensors":[{"size":"1/4''","fovD":220,"fovH":210,"fovV":158},{"size":"1/3''","fovD":220,"fovH":220,"fovV":190}]},
+  {"partNo":"TS-2818S-A02","ttl":16.64,"efl":2.2,"fNo":2,"mbfl":2.16,"maxImageCircle":6.9,"mount":"M12*0.5","construction":"All Glass+Metal","dimensions":"φ14/16*14.48","sensors":[{"size":"1/2.7''","fovD":188,"fovH":160,"fovV":85},{"size":"1/2.3''","fovD":200,"fovH":176,"fovV":130}]},
+  {"partNo":"TS-2918X-A18","ttl":17.75,"efl":1.26,"fNo":2.2,"mbfl":1.84,"maxImageCircle":4.9,"mount":"M12*0.5","construction":"All Glass+Metal","dimensions":"φ18*15.91","sensors":[{"size":"1/2.7''","fovD":240,"fovH":240,"fovV":150},{"size":"1/2.3''","fovD":240,"fovH":240,"fovV":222}]},
+  {"partNo":"TS-2732K-A00","ttl":38.4,"efl":4,"fNo":0.9,"mbfl":5.06,"maxImageCircle":6.6,"mount":"M12*0.5","construction":"All Glass+Metal","dimensions":"φ18*33.34","sensors":[{"size":"1/2.7''","fovD":132,"fovH":111,"fovV":59}]},
+  {"partNo":"TS-2717O-A00","ttl":16.81,"efl":3.2,"fNo":2.2,"mbfl":3.68,"maxImageCircle":6.9,"mount":"M12*0.5","construction":"All Glass+Metal","dimensions":"φ14*13.13","sensors":[{"size":"1/2.7''","fovD":150,"fovH":118,"fovV":60},{"size":"1/3''","fovD":128,"fovH":105,"fovV":54}]},
+  {"partNo":"TS-2722L-B00","ttl":22.3,"efl":1.65,"fNo":2,"mbfl":5.2,"maxImageCircle":8.3,"mount":"M12*0.5","construction":null,"dimensions":"φ14*17.1","sensors":[{"size":"1/2.8''","fovD":118,"fovH":110,"fovV":84},{"size":"1/2.7''","fovD":120,"fovH":115,"fovV":85}]},
+  {"partNo":"TS-2816T-A01","ttl":15.89,"efl":1.83,"fNo":2.4,"mbfl":2.63,"maxImageCircle":6.8,"mount":"M12*0.5","construction":"All Glass+Metal","dimensions":"φ14/16*13.26","sensors":[{"size":"1/2.7''","fovD":212,"fovH":180,"fovV":102},{"size":"1/2.3''","fovD":220,"fovH":198,"fovV":150}]},
+  {"partNo":"TS-1830G-A00","ttl":30,"efl":6,"fNo":1,"mbfl":5.24,"maxImageCircle":9.2,"mount":"M16*0.5","construction":null,"dimensions":"φ18*24.77","sensors":[{"size":"1/1.8''","fovD":69,"fovH":60,"fovV":34}]},
+  {"partNo":"TS-2314T-A10","ttl":14,"efl":1.8,"fNo":2,"mbfl":2.33,"maxImageCircle":4.7,"mount":"M7*0.35","construction":"All Glass+Metal","dimensions":"φ10*11.67","sensors":[{"size":"1/4''","fovD":177,"fovH":136,"fovV":79},{"size":"1/2.8''","fovD":200,"fovH":200,"fovV":105}]}
+];
+
+const SENSOR = { w: 3.896, h: 2.453 };
+// Nominal active areas (mm) assumed for the datasheet's sensor formats
+const FORMATS = {
+  "1/4": [3.6, 2.7], "1/3": [4.8, 2.7], "1/2.8": [5.57, 3.13], "1/2.7": [5.37, 3.02],
+  "1/2.5": [5.76, 3.24], "1/2.3": [6.17, 4.55], "1/2": [6.4, 4.8], "1/1.8": [7.18, 5.32],
+  "1/1.7": [7.6, 4.28], "1/1.2": [10.67, 6.0],
+};
+// Full angle (deg) seen at image height r. k=1 rectilinear, 0 equidistant, <0 fisheye-compressed
+function angle(r, f, k) {
+  const x = r / f;
+  const t = Math.abs(k) < 1e-6 ? x : k > 0 ? Math.atan(k * x) / k : Math.asin(Math.min(1, -k * x)) / -k;
+  return t * 360 / Math.PI;
+}
+function fitLens(lens) {
+  const edge = lens.maxImageCircle / 2, pts = [];
+  for (const s of lens.sensors) {
+    const dims = FORMATS[(s.size.match(/^[\d/.]+/) || [])[0]];
+    if (!dims) continue;
+    const [w, h] = dims;
+    for (const [a, d] of [[s.fovD, Math.hypot(w, h)], [s.fovH, w], [s.fovV, h]])
+      if (typeof a === "number") pts.push([Math.min(d / 2, edge), a]);
+  }
+  let best = { err: Infinity, f: lens.efl, k: 1 };
+  for (let i = -10; i <= 10; i++) for (let j = -150; j <= 150; j++) {
+    const f = lens.efl * (1 + i / 100), k = j / 100;
+    let err = 0;
+    for (const [r, a] of pts) err += (angle(r, f, k) - a) ** 2;
+    if (err < best.err) best = { err, f, k };
+  }
+  return { ...best, rms: Math.sqrt(best.err / pts.length), pts };
+}
+function sensorFov(lens) {
+  const m = fitLens(lens), edge = lens.maxImageCircle / 2, d = Math.hypot(SENSOR.w, SENSOR.h);
+  const at = (x) => angle(Math.min(x / 2, edge), m.f, m.k);
+  return { fovD: at(d), fovH: at(SENSOR.h), fovW: at(SENSOR.w), rms: m.rms, clipped: lens.maxImageCircle < d, m };
+}
+
+const COLUMNS = [
+  ["partNo", "partNo"], ["ttl", "ttl", "Total track length, mm"], ["efl", "efl", "Effective focal length, mm"],
+  ["fNo", "fNo"], ["mbfl", "mbfl", "Mechanical back focal length, mm"], ["maxImageCircle", "maxImageCircle", "mm"],
+  ["mount", "mount"], ["fovD", "Fov(D)", "Diagonal, estimated for your sensor"],
+  ["fovH", "Fov(H)", "Height: across the 2.453 mm side"], ["fovW", "Fov(W)", "Width: across the 3.896 mm side"],
+  ["construction", "construction"], ["dimensions", "dimensions", "Diameter × length, mm"],
+];
+const NUMERIC = new Set(["ttl", "efl", "fNo", "mbfl", "maxImageCircle", "fovD", "fovH", "fovW"]);
+const rows = LENSES.map((l) => ({ ...l, ...sensorFov(l) }));
+let visible = rows;
+let sort = { key: "partNo", dir: 1 };
+
+document.getElementById("note").textContent =
+  rows.length + " lenses. FOV is estimated for a " + SENSOR.w + " × " + SENSOR.h + " mm sensor (diagonal " +
+  Math.hypot(SENSOR.w, SENSOR.h).toFixed(2) + " mm) by fitting each lens's datasheet angles. H = height, W = width. " +
+  "* = image circle is smaller than the sensor diagonal, so the corners go dark.";
+
+const head = document.getElementById("head"), body = document.getElementById("body");
+for (const [key, label, title] of COLUMNS) {
+  const th = document.createElement("th"), b = document.createElement("button");
+  th.scope = "col"; th.dataset.key = key;
+  if (NUMERIC.has(key)) th.className = "num";
+  b.textContent = label; if (title) b.title = title;
+  b.onclick = () => { sort = { key, dir: sort.key === key ? -sort.dir : 1 }; render(); };
+  th.append(b); head.append(th);
+}
+function compare(a, b) {
+  const x = a[sort.key], y = b[sort.key];
+  if (x == null || y == null) return (x == null) - (y == null); // blanks always last
+  const c = typeof x === "number" ? x - y : x.localeCompare(y, undefined, { numeric: true });
+  return c * sort.dir || a.partNo.localeCompare(b.partNo);
+}
+function format(row, key) {
+  const v = row[key];
+  if (v == null) return "–";
+  if (key.startsWith("fov")) return v.toFixed(1) + "°" + (key === "fovD" && row.clipped ? "*" : "");
+  return v;
+}
+function render() {
+  for (const th of head.children)
+    th.dataset.key === sort.key ? th.setAttribute("aria-sort", sort.dir > 0 ? "ascending" : "descending") : th.removeAttribute("aria-sort");
+  body.replaceChildren(...[...visible].sort(compare).map((row) => {
+    const tr = document.createElement("tr");
+    for (const [key] of COLUMNS) {
+      const td = tr.insertCell();
+      td.textContent = format(row, key);
+      if (NUMERIC.has(key)) td.className = "num";
+    }
+    return tr;
+  }));
+}
+// The filter is a JavaScript expression evaluated once per lens, with the lens as `item`
+const filter = document.getElementById("filter"), status = document.getElementById("status");
+filter.title = "Fields: " + COLUMNS.map(([key]) => "item." + key).join(", ");
+function applyFilter() {
+  const text = filter.value.trim();
+  let error = "";
+  try {
+    if (text) {
+      const test = new Function("item", '"use strict"; return (' + text + "\n);");
+      visible = rows.filter((row) => test({ ...row }));
+    } else visible = rows;
+  } catch (e) { error = e.message; } // keep the last working result while typing
+  filter.setAttribute("aria-invalid", Boolean(error));
+  status.className = error ? "error" : "";
+  status.textContent = (error ? error + ". Still showing the last valid filter: " : "") + visible.length + " of " + rows.length + " lenses";
+  render();
+}
+filter.oninput = applyFilter;
+applyFilter();
+</script>
+</body>
+</html>
